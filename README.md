@@ -11,6 +11,10 @@ Save a link, add a note and organize your collection by topic. LinkVault is avai
 | Browser | [Open LinkVault](https://milleran41.github.io/MyLinks/) · [Download HTML edition](https://github.com/milleran41/MyLinks/releases/latest/download/LinkVault.zip) | Save links, notes and screenshots in your browser. |
 | Windows x64 | [Portable 11 source and build guide](PORTABLE.md) | Preview live sites or use a compact text list. |
 
+## LinkVault App · Windows desktop
+
+Version 0.11.0.0 (x64) was submitted for Microsoft Store certification on 17 December 2026. The download above is the browser edition. The Windows app uses WebView2 for optional website previews. Opening a preview contacts the site. Export your library before switching editions or uninstalling. See [privacy details](PRIVACY.md).
+
 ## LinkVault Portable 11 · Windows preview
 
 ![LinkVault Portable 11 with two categories and three saved links. The arrow points to Settings.](portable-11.png)
@@ -32,7 +36,7 @@ Drag a row by its number to reorder it. Repeated URLs are highlighted within a c
 | **Run in browser** | Open <https://milleran41.github.io/MyLinks/> |
 | **Install as an app** | Open the link above in Edge or Chrome → `⋯` → *Apps* → *Install this site as an app* |
 | **Single file** | Download [LinkVault.zip](https://github.com/milleran41/MyLinks/releases/latest/download/LinkVault.zip), unpack it, double-click `LinkVault.html` |
-| **Microsoft Store** | Not published yet — packaging steps are in [STORE.md](STORE.md) |
+| **Microsoft Store** | Desktop submission pending. See the Windows section above. |
 
 The browser edition is a standalone HTML app, so the file you launch is
 `LinkVault.html`. The installed web app is the same code and stores data in the same
@@ -146,4 +150,3 @@ just without install/offline support.
 ## License
 
 [MIT](LICENSE)
-
