@@ -1,17 +1,31 @@
 # LinkVault
 
-[![Latest release](https://img.shields.io/github/v/release/milleran41/MyLinks?label=download&sort=semver)](https://github.com/milleran41/MyLinks/releases/latest)
+[![Browser release](https://img.shields.io/github/v/release/milleran41/MyLinks?label=browser&sort=semver)](https://github.com/milleran41/MyLinks/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Open in browser](https://img.shields.io/badge/open%20in%20browser-GitHub%20Pages-2563eb)](https://milleran41.github.io/MyLinks/)
 
-LinkVault is a simple app for saving links, notes and screenshots in one local table. It
-runs entirely in your browser: no installation, no server, no account, no `.exe` file.
-The same build works as a single HTML file, as an installable web app (PWA), and as a
-Microsoft Store app.
+Save a link, add a note and organize your collection by topic. LinkVault is available as a browser app and a Windows source preview.
 
-![LinkVault screenshot](assets/screenshot.png)
+| Edition | Start here | What you can do |
+| --- | --- | --- |
+| Browser | [Open LinkVault](https://milleran41.github.io/MyLinks/) · [Download HTML edition](https://github.com/milleran41/MyLinks/releases/latest/download/LinkVault.zip) | Save links, notes and screenshots in your browser. |
+| Windows x64 | [Portable 11 source and build guide](PORTABLE.md) | Preview live sites or use a compact text list. |
 
-## Get LinkVault
+## LinkVault Portable 11 · Windows preview
+
+![LinkVault Portable 11 with two categories and three saved links. The arrow points to Settings.](portable-11.png)
+
+*Open Settings to choose a backup folder. Click the eye beside a link to preview the site in a separate window.*
+
+Drag a row by its number to reorder it. Repeated URLs are highlighted within a category. Right-click a row number to delete an entry. The interface supports 22 languages.
+
+**Moving from an earlier edition?** Keep your original JSON export. Portable 11 imports categories, links and notes. It skips screenshots and image-only rows. Importing replaces the current library.
+
+## Browser edition
+
+![Browser edition with the screenshot column](assets/screenshot.png)
+
+### Run the browser edition
 
 | Option | What to do |
 | --- | --- |
@@ -20,11 +34,11 @@ Microsoft Store app.
 | **Single file** | Download [LinkVault.zip](https://github.com/milleran41/MyLinks/releases/latest/download/LinkVault.zip), unpack it, double-click `LinkVault.html` |
 | **Microsoft Store** | Not published yet — packaging steps are in [STORE.md](STORE.md) |
 
-There is no `.exe` file. LinkVault is a standalone HTML app, so the file you launch is
+The browser edition is a standalone HTML app, so the file you launch is
 `LinkVault.html`. The installed web app is the same code and stores data in the same
 place (the browser's IndexedDB for that origin).
 
-## Features
+### Features
 
 - Save links, descriptions and screenshots in a clean table.
 - Organize records into pages/categories.
@@ -35,7 +49,7 @@ place (the browser's IndexedDB for that origin).
 - Use a multilingual interface (22 languages).
 - Install as an app and work fully offline.
 
-## Pages and Categories
+### Pages and Categories
 
 On first launch, LinkVault creates one default page. In English it is named `Home`; in
 Russian it is `Главная`; in other interface languages it is translated as well.
@@ -49,7 +63,7 @@ Russian it is `Главная`; in other interface languages it is translated as
 If you manually rename the default page, it becomes a custom page name and is no longer
 translated automatically.
 
-## Adding Records
+### Adding Records
 
 Each row has four columns:
 
@@ -68,7 +82,7 @@ To add a record:
 
 If you paste a link without `https://`, LinkVault adds it automatically.
 
-## Adding Screenshots
+### Adding Screenshots
 
 1. Take a screenshot on your computer.
    - On Windows, you can use `Win + Shift + S`.
@@ -80,14 +94,14 @@ If you paste a link without `https://`, LinkVault adds it automatically.
 Double-click a screenshot to open it larger. Use the `✕` button on the image to remove it
 from the row.
 
-## Editing, Moving, and Deleting
+### Editing, Moving, and Deleting
 
 - To edit a link or description, click the cell and change the text.
 - To move a row, drag it to another position.
 - To delete a row, right-click the row number and choose `Delete row`.
 - If the same link is added more than once, duplicate rows are highlighted automatically.
 
-## Backups
+### Backups
 
 Your data is stored inside your browser. If browser data is cleared, LinkVault data can
 be lost.
@@ -96,13 +110,13 @@ Use the `Save` button regularly to create a backup file named `LinkVault_backup.
 the `Load` button to restore data from a backup — it restores old backup files as well,
 skipping damaged rows instead of failing.
 
-## Privacy
+### Browser privacy
 
 LinkVault has no server and no network calls of its own: no accounts, analytics, ads or
 trackers. Data stays in the local browser database, and backups are files you create
 yourself. See [PRIVACY.md](PRIVACY.md).
 
-## Project files
+### Browser project files
 
 - `LinkVault.html` - the whole app (HTML, CSS, JavaScript, IndexedDB).
 - `index.html` - entry page that opens the app (used by GitHub Pages and the PWA).
@@ -117,9 +131,9 @@ yourself. See [PRIVACY.md](PRIVACY.md).
 Personal backup files such as `LinkVault_backup.json` are intentionally not published and
 are not included in the archive.
 
-## Development
+### Development
 
-The app is a single static file with no build step and no dependencies. To run it locally
+The browser app is a single static file with no build step and no dependencies. To run it locally
 with a service worker (offline install needs `http://` or `https://`):
 
 ```bash
@@ -132,3 +146,4 @@ just without install/offline support.
 ## License
 
 [MIT](LICENSE)
+
