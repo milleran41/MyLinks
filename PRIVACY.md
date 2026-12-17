@@ -1,66 +1,31 @@
-# Privacy Policy — LinkVault
+# LinkVault · Privacy / Конфиденциальность
 
-Last updated: 26 November 2026
+17 December 2026 · CodeWerk Studio
 
-LinkVault is a local link manager. It does not have a server, an account system, or any
-network features.
+## Windows · LinkVault App and Portable 11
 
-## What LinkVault stores
+Links, categories and notes may contain personal data. The app keeps them on your computer to organize and display your collection. The desktop edition uses your Windows user profile. The portable edition uses its data folder. Protect access to these folders through your Windows account and device security. Treat JSON exports as readable files. If you choose a synced folder, its provider may copy backups to other devices or the cloud.
 
-- Links, descriptions, page names and screenshots that you type or paste into the app.
-- The interface language you pick.
+Opening or previewing a link contacts the website and potentially third-party services it loads. They may receive your IP address, the requested address including query parameters, browser information and any information you enter. Their privacy policies apply. The desktop preview uses an InPrivate WebView2 profile. This does not hide your IP address. To avoid visiting sites, use text mode and do not open links. WebView2 is a Microsoft runtime.
 
-All of this is stored by your browser in its local database (IndexedDB) and in
-`localStorage`, on your own device only.
+You can view, edit, export or delete records in the app. Keep an independent export before uninstalling. Deleting a record does not erase existing backups or exports. Delete these separately, including any synced copies. Support email is used to answer your request. Please do not send your private collection.
 
-## What LinkVault sends
+## Browser edition
 
-Nothing. LinkVault makes no network requests of its own, contains no analytics, no
-telemetry, no advertising, no cookies and no third-party scripts. The only network
-activity is the browser fetching the page itself when the app is opened from a website
-or installed from the Microsoft Store.
+The browser stores your library, including any screenshots, in IndexedDB and preferences in local storage. The hosting service receives ordinary web requests when you load the hosted app. Opening links contacts external sites. Export before clearing browser site data. Delete exported files separately.
 
-## Backups
+## Windows · По-русски
 
-The `Save` button creates a JSON file with your data and saves it where you choose.
-That file is created on your device and is never uploaded anywhere. You control where
-it is stored and who can see it.
+Ссылки, категории и заметки могут содержать личные сведения. Программа хранит их для показа и упорядочивания коллекции. Версия Desktop использует профиль пользователя Windows, Portable — свою папку данных. Защитите доступ к компьютеру и файлам. JSON можно прочитать обычным текстовым редактором. В синхронизируемой папке резервные копии могут попасть в облако.
 
-## Deleting your data
+При переходе по ссылке или предпросмотре сайт и подключённые им сервисы могут получить IP-адрес, адрес страницы с параметрами, сведения о браузере и введённые данные. Действуют правила этих сайтов. Режим InPrivate в Microsoft WebView2 не скрывает IP. Чтобы исключить такие переходы, включите текстовый режим и не открывайте ссылки.
 
-Delete records or pages inside the app, or clear the site data in your browser
-(Settings → Privacy → Site data). Removing the installed app from Windows deletes the
-app data stored for it. A copy of your data exists only in backup files that you created
-yourself.
+Записи можно просматривать, изменять, экспортировать и удалять. Перед удалением приложения сохраните экспорт отдельно. Старые копии, включая облачные, нужно удалить самостоятельно.
 
-## Third parties
+## Браузерная версия
 
-LinkVault has no third-party services, SDKs or trackers. Links you open from the table
-open in your browser and are then covered by the privacy policy of the site you visit.
+Браузер хранит коллекцию и скриншоты в IndexedDB, настройки — в локальном хранилище. При загрузке веб-версии запрос получает хостинг, при открытии ссылок — внешние сайты. Перед очисткой данных сайта экспортируйте коллекцию. Экспортированные файлы удаляются отдельно.
 
-## Children
+## Contact / Связь
 
-LinkVault does not collect any personal data, from anyone.
-
-## Contact
-
-Questions about this policy: open an issue at
-<https://github.com/milleran41/MyLinks/issues>.
-
----
-
-# Политика конфиденциальности — LinkVault
-
-LinkVault — локальный менеджер ссылок. У приложения нет сервера, учётных записей и
-сетевых функций.
-
-- Ссылки, описания, названия страниц и скриншоты, которые вы вводите, хранятся только
-  на вашем устройстве: в локальной базе браузера (IndexedDB) и в `localStorage`.
-- Приложение не отправляет данные в интернет, не содержит аналитики, телеметрии,
-  рекламы, cookie и сторонних скриптов.
-- Резервная копия (`Сохранить`) — это JSON-файл, который создаётся на вашем компьютере
-  и никуда не загружается.
-- Удалить данные можно внутри приложения, через очистку данных сайта в браузере или
-  удалив установленное приложение из Windows.
-
-Вопросы: <https://github.com/milleran41/MyLinks/issues>.
+linksaverpro.help@gmail.com · Используем письма для ответа на запрос. Не присылайте личную коллекцию.
