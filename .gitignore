@@ -1,4 +1,11 @@
 # Local backups and test data
+LinkVault_Data/
+links.compact.json
+links.compact.previous.json
+LinkVault_data.json
+links.json
+*.tmp
+*.log
 LinkVault_backup.json
 *.backup.json
 

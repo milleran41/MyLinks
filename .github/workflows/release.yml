@@ -3,7 +3,7 @@ name: Release
 on:
   push:
     tags:
-      - 'v*'
+      - 'v1.*'
 
 permissions:
   contents: write
@@ -28,3 +28,4 @@ jobs:
         with:
           files: build/LinkVault.zip
           generate_release_notes: true
+          make_latest: false

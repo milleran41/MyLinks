@@ -1,0 +1,2565 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAb9SURBVHhe7ZtrbFNlGMf7kY9+9CMfiQE2BAWE3RiMrbu027qt3aUtN7c5x8o2EBPUKYkxxgTUxMVPVRMhQcxCYmKCyJGQiJABn0DQYIlgoDvntBuX3dnj87Rv2Tmnp+t7Rs88Lf6Tf07Wy9Lf/33P8z6n76ntfxlUnu/e8jyfWJzXJg6sUXgtuWXerzCvJ3vi3qjwpoSbxIEChYvIDXGXKFzKvI1cH/d2he214XK7I5zPPmZmRdCrveKRPO/I73leEfLRa8htIryMRnhY2yrCOnKLCAgOr6IRHtY3i7ChWYKN6NfIHgk2oTeT3RIUoAvJTRIUkRslKEaXoLeQGyQoRW9FbyO7JChDbyfXS1COriDXSWBHVzile5W10mBGwnjJF35xJYIj/ASOOlgd3l4rAcJDFbqa7JSGHI7ocoZjTAifj/Ch1QSenfBQE7MYdThEJ8Pi00rffecqHPVsh3egnWQHukY8yPAWFo18rsHXouvoWDPiZpj6Yud81k97Pfi6mpgnaqulDQw3WbGCl6Pw9WgXHaulqwxXLZr6WVztueBd1RI0oBurdIriKq80+DzAN1ShK8ULDHteOPohq8O37IjAzvbIM8E3opvQ2B+8wNCp0wvnWxX+0OEx+PXiFNwPP4GEHj2ag8tXpuHTzx4uCr6pEm2X/AwfA2gN+60G7/LKcPrsJENOrZs3Z6CrK2oI3o322OUjDB8DoAsaC8H7OyOqEU8nmhF9gVF+eDrapeMM32bLxwKYDfCR6BO4c3eW/aXW3Tuz4HbJXPAeuwTNdklg+DYbwgetDH/m50nw+iNPC15Dgwzfnxxnz85rCB/jhIfmCk0AVoU/+vnDlNX+y8FH7FVxTU/NQXO9zAOvDgDhg9kGnyh4ob9m2Kvj2r93NC18C7pVG0A2wlPB++HUBHtHXEc/fsgDD23KANZRAFkITwXvxDF1LfjiCAaQHh7aypUBtIjBbISngnfpwhR7Z1wfvjvGAw9ebQDZCB/ojMYKn1IdrREeeHUACB9cSvgorudaTU4aa2+p2v9xQ10Ab9+a4YL3of1JASwBfGdvFMYn1COmp3TtLcFfHZ5mr46LZsLB7lFeePCXKQPwiEGz4fsPjcKsfhOnq1TtrR486eS34/zw2yXYoQxgg0cO/lfwRtrbVPDnfpo0Bo/eqQxgIwZgFnzPW/rw167PGGpvMwqvG4AJ8FTwJnTO+dNnJlNWe7321ueOZBo+OQAz4KOjxuATBU/b3t7A2aLVs8DvQu8uk+cD2IQBZBpeb52/dn2aa53XtrdaZQAedm9TBLCZAjAZnqQ85xda57XtrVIZgoc9qgDcctBseKr0PPBU8IYvqtvbhDIID3u2agIwE550A5sbHvh+vJyd0/k3GYaH15UBFFIAJsArl7+p6bm08FTtH2MDpJUJ8JoAGuVgpuHpwuaWppoP4hK3EPzYWDL88G9TGYdvR3ckBZBheKr2X3/zmD0SF63ph98f05321PpqdfvWrFnw0LFFE0Cm4angUXd3V6fNvXJ5Gk4cH49V+3NnJ+GJzjl//x8T4Utl6FQGUIwBGIFv3pUePlHwDhwYZc/yy3R49BvKAEowAF542q765Xzyjs1CX2bQtI9GdIZZR3+HlgBeNwBO+A8+esA+6rwWgk8UPK9HBgHb4IV09dL0ksB3JQXgkoM88LRLO3xFfVFCmxbp4JUFb7c3An9iT6CVGUtdKviuLTK8qQygFAPggactam215m1vCd6ES9rFwkO3MoCtGAAP/I72CPvIcRlpby0GD90l2gDSwNOdGd296orO295aEB72agNIB0+3pdQ1yrGWNiGe9tai8OoAyjCAdPCJ21KMtLdWhe+hY7E2AA54qva87S1tWmi/tydZAb6nWIaAKoB6OcgDTwWPp72l9V67Y0OyEDwEChUB0P32PPCJgreY9tZS8EUUgPQjw7fZKurFDl74RMEz0t6eOmFw08Jk+H3o3sLIIMO32WK/tjAAnyh46dpb2qt7p8/AdtVSwceOUoDh22xFvtAyu1OaMAKvLHh+twwDb4/Bsa8ew3dYAz45/AB626NGNiqXFL4vdhRXMPy4EH5oMfCcNyRZCr6vQAox7HlVOUTncwFfKEN/gWL6K1XlFC/kOnxfgXzvvaLQMoaslsMRzkf4iZwdefT+ArGD4erL4RgJ5Cp8v3LpW0gIP5hzI4+NT8qpr6fa6pFALo28IfiEXNXhcleVFMrmgpf2nOeRq3IkgAGEsgW+F8ERfqCnSPGrkEzIUyWucGMYnko5iPACwgsIHzPCCwgvILyA8DEjvEB3Y9ENSQj+1AgvILyA8ALCCwgfM8ILtGNDmxb0rW3CCC8gvIDwAsLHjZezCC/QVd2+uIcQfqC/yKQfUOembLZ/AYVX8z2W+vLcAAAAAElFTkSuQmCC">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="description" content="LinkVault">
+    <title>LinkVault - Управление ссылками</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-hover: #1d4ed8;
+            --danger: #dc2626;
+            --warning: #f59e0b;
+            --success: #10b981;
+            --info: #0ea5e9;
+            --bg: #f8fafc;
+            --border: #cbd5e1;
+            --text: #1e293b;
+            --text-muted: #94a3b8;
+            --cell-hover: #f1f5f9;
+        }
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            margin: 0; padding: 20px;
+            background: var(--bg); color: var(--text);
+            height: 100vh; display: flex; flex-direction: column;
+        }
+        .header {
+            display: flex; justify-content: space-between; align-items: center;
+            margin-bottom: 15px; flex-shrink: 0;
+        }
+        h1 {
+            margin: 0; font-size: 22px; font-weight: 700;
+            color: var(--primary); display: flex; align-items: center; gap: 10px;
+        }
+        .header,.header-buttons {flex-wrap:wrap} .header-buttons { display: flex; gap: 8px; }
+        .language-select {
+            padding: 8px 10px; border: 1px solid var(--border); border-radius: 6px;
+            background: white; color: var(--text); font-size: 13px; cursor: pointer;
+        }
+        .btn {
+            padding: 8px 16px; border: none; border-radius: 6px; cursor: pointer;
+            font-size: 13px; font-weight: 500; transition: all 0.2s;
+            display: flex; align-items: center; gap: 6px;
+        }
+        .btn-save { background: var(--success); color: white; }
+        .btn-save:hover { background: #059669; }
+        .btn-load { background: var(--primary); color: white; }
+        .btn-load:hover { background: var(--primary-hover); }
+        .btn-about { background: var(--info); color: white; }
+        .btn-about:hover { background: #0284c7; }
+        .tabs-container {
+            display: flex; align-items: center; gap: 6px;
+            margin-bottom: 15px; overflow-x: auto; padding-bottom: 8px;
+            flex-shrink: 0;
+        }
+        .tab {
+            padding: 7px 14px; background: white; border: 1px solid var(--border);
+            border-radius: 6px 6px 0 0; cursor: pointer; display: flex;
+            align-items: center; gap: 8px; font-size: 13px; transition: 0.2s;
+            color: #475569; white-space: nowrap; user-select: none;
+        }
+        .tab.active {
+            background: var(--primary); color: white; border-color: var(--primary); font-weight: 600;
+        }
+        .tab:hover:not(.active) { background: #eef2ff; }
+        .tab .tab-name {
+            min-width: 20px; display: inline-block; outline: none;
+        }
+        .tab .tab-name[contenteditable]:not([contenteditable="false"]) {
+            cursor: text; user-select: text;
+        }
+        .tab.active .tab-name[contenteditable]:not([contenteditable="false"]):focus {
+            background: rgba(255,255,255,0.2); border-radius: 3px;
+        }
+        .tab:not(.active) .tab-name[contenteditable]:not([contenteditable="false"]):focus {
+            background: white; color: var(--text); border-radius: 3px; box-shadow: 0 0 0 2px var(--primary);
+        }
+        .tab-close {
+            font-size: 15px; line-height: 1; padding: 0 4px; border-radius: 50%;
+            cursor: pointer; opacity: 0.7;
+        }
+        .tab-close:hover { opacity: 1; background: rgba(0,0,0,0.15); }
+        .add-tab {
+            padding: 6px 10px; background: #e2e8f0; border: none; border-radius: 6px;
+            cursor: pointer; font-size: 16px; line-height: 1; color: #475569;
+        }
+        .add-tab:hover { background: #cbd5e1; }
+        .table-container {
+            width: 100%; flex: 1;
+            min-height:0;
+            overflow-y: scroll !important;
+            overflow-x: hidden !important;
+            background: white; border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            border: 1px solid var(--border);
+            position: relative;
+        }
+        .table-container::-webkit-scrollbar { width: 14px !important; }
+        .table-container::-webkit-scrollbar-track {
+            background: #f1f5f9 !important; border-radius: 7px !important;
+        }
+        .table-container::-webkit-scrollbar-thumb {
+            background: #cbd5e1 !important; border-radius: 7px !important;
+            border: 3px solid #f1f5f9 !important;
+        }
+        .table-container::-webkit-scrollbar-thumb:hover { background: #94a3b8 !important; }
+        .table-container { scrollbar-width: thin !important; scrollbar-color: #cbd5e1 #f1f5f9 !important; }
+        table { width: 100%; border-collapse: separate; border-spacing: 0; background: white; }
+        th {
+            background: #f8fafc; padding: 10px 12px; text-align: left;
+            font-weight: 600; color: #475569; border-bottom: 2px solid var(--border);
+            border-right: 1px solid var(--border); font-size: 13px;
+            position: sticky; top: 0; z-index: 10;
+        }
+        th:last-child { border-right: none; }
+        td {
+            padding: 6px 10px; border-bottom: 1px solid #e2e8f0;
+            border-right: 1px solid #e2e8f0; vertical-align: middle; font-size: 13px;
+        }
+        td:last-child { border-right: none; }
+        tr:last-child td { border-bottom: none; }
+        tr:hover { background: #f8fafc; }
+        tr.context-active { background: #dbeafe !important; }
+        
+        tr.draggable { cursor: auto; }
+        tr.draggable:active { cursor: grabbing; }
+        tr.dragging { opacity: 0.4; background: #e0e7ff !important; }
+        tr.drag-over { border-top: 3px solid var(--primary) !important; }
+        tr.drag-over td { background: #eef2ff !important; }
+        tr.duplicate { background: #fef3c7 !important; }
+        tr.duplicate:hover { background: #fde68a !important; }
+        tr.duplicate td { border-left: 3px solid var(--warning); }
+        .col-num { width: 50px; text-align: center; color: var(--text-muted); font-weight: 600; cursor: pointer; }
+        .col-num:hover { color: var(--danger); background: #fef2f2; }
+        .col-link { width: 28%; min-width: 180px; }
+        .col-img { width: 150px; text-align: center; }
+        .col-desc { width: 42%; min-width: 200px; }
+        td[contenteditable] {
+            padding: 5px 8px; border-radius: 4px; outline: none;
+            color: var(--text); cursor: text; transition: background 0.15s;
+        }
+        td[contenteditable]:hover { background: var(--cell-hover); }
+        td[contenteditable]:focus { background: white; box-shadow: 0 0 0 2px var(--primary); }
+        .link-cell a {
+            color: var(--primary); text-decoration: none; word-break: break-all;
+            display: block; pointer-events: auto;
+        }
+        .link-cell a:hover { text-decoration: underline; }
+        .truncate { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: help; }
+        .tooltip-text {
+            visibility: hidden; background: #0f172a; color: #fff; text-align: left;
+            border-radius: 6px; padding: 10px 12px; position: fixed; z-index: 9999;
+            width: max-content; max-width: 450px; max-height: 280px;
+            overflow-y: auto !important; white-space: normal; word-wrap: break-word;
+            opacity: 0; transition: opacity 0.15s; pointer-events: none;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25); font-size: 13px; line-height: 1.4;
+            scrollbar-width: thin !important;
+            scrollbar-color: rgba(255,255,255,0.4) rgba(255,255,255,0.1) !important;
+        }
+        .tooltip-text::-webkit-scrollbar { width: 8px !important; }
+        .tooltip-text::-webkit-scrollbar-track { background: rgba(255,255,255,0.1) !important; border-radius: 4px !important; }
+        .tooltip-text::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.4) !important; border-radius: 4px !important; }
+        .tooltip-text::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.7) !important; }
+        
+        .truncate:hover .tooltip-text { visibility: visible; opacity: 1; }
+        .placeholder { color: var(--text-muted); font-style: italic; pointer-events: none; font-size: 12px; }
+        #contextMenu {
+            display: none; position: fixed; background: white; border: 1px solid var(--border);
+            border-radius: 6px; box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            z-index: 10000; overflow: hidden; min-width: 160px;
+        }
+        #contextMenu button {
+            display: block; width: 100%; padding: 9px 14px; text-align: left;
+            background: none; border: none; cursor: pointer; font-size: 13px; color: var(--danger);
+        }
+        #contextMenu button:hover { background: #fef2f2; }
+        #notification {
+            position: fixed; top: 20px; right: 20px; padding: 12px 20px;
+            background: var(--success); color: white; border-radius: 6px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15); z-index: 30000;
+            opacity: 0; transform: translateY(-20px); transition: all 0.3s;
+            pointer-events: none;
+        }
+        #notification.show { opacity: 1; transform: translateY(0); }
+    #prefs{color:var(--text);border:1px solid #dfe6ef;border-radius:16px;width:min(470px,94vw);padding:0;max-height:92vh;box-shadow:0 20px 70px #11284c30;font-size:14px}
+#prefs::backdrop{background:#10224266}
+#prefs header,#prefs footer,#prefs .line{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#prefs section,#prefs header,#prefs footer{padding:14px 22px;border-bottom:1px solid #e6ecf3}
+#prefs header,#prefs footer{background:#f5f8ff;position:sticky;z-index:2}
+#prefs header{top:0}#prefs footer{bottom:0;color:#526682;font-size:12px}
+#prefs h2{margin:0;font-size:19px}
+#prefs p{font-size:13px;line-height:1.45;color:#526682;margin:7px 0;overflow-wrap:anywhere}
+#prefs p:last-child{margin-bottom:0}
+#prefs label{cursor:pointer}#prefs input{accent-color:#2563eb;vertical-align:middle;width:17px;height:17px;margin:0 4px 0 0}
+#prefs label+label{margin-top:10px}
+#prefs .btn:not(.btn-load),#openPrefs{background:#e8effb;color:#194da7}
+#prefs .btn:hover,#openPrefs:hover{filter:brightness(.95)}
+#backupNotice{background:#fff3ce;padding:9px;margin-bottom:10px;font-size:14px}
+#guide{max-width:min(500px,92vw);max-height:88vh;overflow:auto;line-height:1.45;padding:22px;border:none;border-radius:16px;color:var(--text);font-size:14px}
+#guide h2{color:var(--primary);margin:0 0 15px}#guide p{margin:6px 0 14px}#guide::backdrop{background:#10224266}
+[dir=rtl] th,[dir=rtl] .tooltip-text,[dir=rtl] #contextMenu button{text-align:right}
+[dir=rtl] .col-num,[dir=rtl] .col-img{text-align:center}
+[dir=rtl] .link-cell a,[dir=rtl] .link-cell .tooltip-text{direction:ltr;unicode-bidi:isolate;text-align:left}
+[dir=rtl] .link-cell:focus{direction:ltr;text-align:left}
+#prefs,#guide,.btn{overflow-wrap:anywhere}
+#notification{max-width:90vw}
+#prefs select{max-width:100%}
+#mainTable{table-layout:fixed} .table-container{overflow-anchor:none}
+#tableBody .gap td{padding:0;border:0;line-height:0;font-size:0;background:white}
+#tableBody .col-img{padding-block:3px}
+#tableBody .placeholder{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#tableBody .truncate{white-space:nowrap}
+#tableBody td[contenteditable]:focus{overflow-wrap:anywhere}
+#mainTable .col-desc{width:auto}#mainTable .col-num{width:75px}
+#views{display:flex;flex-wrap:wrap;gap:3px;background:#e8eef8;padding:4px;border-radius:10px;width:fit-content;max-width:100%;margin-bottom:12px}
+#views button,.eye,#dismiss{cursor:pointer;border:none;background:transparent;color:#435575;border-radius:7px;padding:7px 13px;font:500 13px 'Segoe UI',sans-serif}
+#views button[aria-pressed=true]{background:white;color:#1d4ed8;box-shadow:0 1px 5px #21356425}
+.eye,#dismiss{color:var(--primary);padding:4px 8px;vertical-align:middle}
+.eye:hover,#dismiss:hover,#views button:hover{background:#dbeafe}
+.eye svg,th svg{display:block;margin:auto}
+.eye[hidden],body[data-mode=text] .col-img{display:none}
+body[data-mode=live] .col-img{width:60px;padding:0}
+body .col-link{width:36%}
+#preview{width:min(1120px,94vw);height:88vh;max-height:94vh;padding:0;border:1px solid #b5c5db;border-radius:15px;box-shadow:0 16px 70px #10204055;color:#233952}
+#preview[open]{display:flex;flex-direction:column}
+#preview::backdrop{background:#10224288}
+#preview header{display:flex;align-items:center;padding:12px;gap:12px}
+#preview a{text-decoration:none;flex-shrink:0}
+#preview p{font-size:13px;margin:0;padding:0 14px 12px;color:#516783}
+#address{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px}
+#site{flex:1;border-top:1px solid #dfe6ef;min-height:0}
+#site iframe{display:block;width:100%;height:100%;border:0}
+#fullTip{pointer-events:auto;visibility:visible;opacity:1;white-space:pre-wrap;overflow-wrap:anywhere;max-width:min(540px,90vw);max-height:42vh;overscroll-behavior:contain}
+#tableBody .col-desc .tooltip-text{display:none}
+.urlBox{display:flex;align-items:center;gap:4px}
+.urlBox a{flex:1;min-width:0;cursor:pointer;direction:ltr}
+.urlBox a:not([href]){color:inherit;cursor:text}
+.editURL{display:grid;place-items:center;flex:none;width:24px;height:24px;border:0;border-radius:5px;background:transparent;color:#536987;cursor:pointer}
+.editURL:hover,.editURL:focus-visible{color:#1d4ed8;background:#dbeafe}
+#tableBody .link-cell:has(.urlBox){padding-block:3px}
+#tableBody .col-num{touch-action:none;user-select:none;cursor:grab;padding-inline:3px}
+#tableBody .col-num::before{content:"⠿";margin-inline-end:5px;color:#788ba4}
+#tableBody .col-desc{cursor:text;overflow:hidden;padding-block:4px}
+#tableBody .col-desc textarea{display:block;width:100%;height:22px;line-height:20px;resize:none;overflow:auto;scrollbar-width:none;font:inherit;border:0;padding:1px 2px;box-sizing:border-box;outline:1px solid var(--primary)}
+</style>
+</head>
+<body>
+    <div class="header">
+        <h1>🔗 LinkVault <small style="font-size:11px;color:#64748b">Portable 11</small></h1>
+        <div class="header-buttons">
+            <select id="languageSelect" class="language-select" onchange="setLanguage(this.value)" ></select>
+            <button class="btn btn-save" onclick="saveToFile()">💾 <span data-i18n="save">Сохранить</span></button>
+            <button class="btn btn-load" onclick="loadFromFile()">📂 <span data-i18n="load">Загрузить</span></button>
+            <button class="btn" id="openPrefs">⚙️ <span data-ui="title"></span></button>
+            <button class="btn btn-about" onclick="openAbout()">ℹ️ <span data-i18n="about">О программе</span></button>
+        </div>
+    </div>
+    
+    <div id="backupNotice" role="status" hidden></div>
+<dialog id="guide" aria-labelledby="guideHeading">
+<h2 id="guideHeading">LinkVault · <span data-i18n="about"></span></h2>
+<p data-i18n="local"></p>
+<strong data-i18n="addPageTitle"></strong> ＋
+<p data-i18n="renameHint"></p><p data-i18n="move"></p>
+<strong data-ui="folder"></strong><p data-i18n="disk"></p><p data-ui="hint"></p>
+<strong data-ui="export"></strong><p data-ui="details"></p>
+<button class="btn btn-load" onclick="this.closest('dialog').close()" data-i18n="close"></button>
+</dialog><dialog id="prefs" aria-labelledby="prefsTitle">
+<header><h2 id="prefsTitle" data-ui="title"></h2><button class="btn" onclick="prefs.close()" aria-label="×">✕</button></header>
+<section><strong data-ui="folder"></strong><p id="locationLabel" dir="auto"></p>
+<button class="btn" style="margin-bottom:6px" onclick="host.postMessage('0|folder||')">📂 LinkVault_Data</button>
+<button class="btn" id="resetPath" onclick="runStorage(async()=>{await settings({native:true});rootFolder=portable;put('last',0);paused=false;displayStorage()})">↩ LinkVault_Data</button>
+<button class="btn" id="choose" onclick="runStorage(chooseFolder)"></button>
+<p><span data-ui="last"></span> · <b id="lastDate"></b></p></section>
+<section><label><input id="auto" type="checkbox"> <strong data-ui="auto"></strong></label>
+<label class="line"><span data-ui="every"></span><select id="interval" class="language-select"></select></label>
+<p data-ui="hint"></p></section>
+<section><strong data-ui="transfer"></strong><p data-ui="details"></p>
+<div class="line"><button class="btn btn-load" id="export" onclick="exportAll()" data-ui="export"></button><button class="btn" id="legacy" onclick="importJSON()"></button></div></section>
+<footer><span data-ui="saved"></span><button class="btn btn-load" data-ui="done" onclick="prefs.close()"></button></footer>
+</dialog>
+<div id="views"><button data-mode="live" data-i18n="live"></button><button data-mode="text" data-i18n="text"></button></div>
+<div class="tooltip-text" id="fullTip" dir="auto" hidden></div>
+<dialog id="preview" aria-labelledby="address"><header><b id="address" dir="ltr"></b><a class="btn btn-load" target="_blank" rel="noopener noreferrer" id="external" data-i18n="outside"></a><button autofocus id="dismiss">✕</button></header><p data-i18n="blocked"></p><div id="site"></div></dialog>
+<div class="tabs-container" id="tabsContainer">
+        <button class="add-tab" onclick="addNewPage()" title="Добавить страницу" data-i18n-title="addPageTitle">+</button>
+    </div>
+    <div class="table-container">
+        <table id="mainTable">
+            <thead>
+                <tr>
+                    <th class="col-num">№</th>
+                    <th class="col-link" data-i18n="columnLink">Ссылка</th>
+<th class="col-img"></th>
+                    <th class="col-desc" data-i18n="columnDescription">Описание</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+        </table>
+    </div>
+    <div id="contextMenu">
+        <button onclick="deleteContextRow()" data-i18n="deleteRow">Удалить строку</button>
+    </div>
+    <div id="saveFailure" role="alert" style="color:#b91c1c" hidden></div><div id="notification"></div>
+    <script>
+        const DB_NAME = 'LinkVaultDB';
+        const DB_VERSION = 1;
+        let db;
+        let prefsDB;
+        const LANG_KEY = 'LinkVaultLanguage';
+const translations={
+ "ru": {
+  "appTitle": "LinkVault - Управление ссылками",
+  "renameHint": "Дважды нажмите, чтобы переименовать",
+  "save": "Сохранить",
+  "about": "О программе",
+  "addPageTitle": "Добавить страницу",
+  "columnLink": "Ссылка",
+  "columnDescription": "Описание",
+  "deleteRow": "Удалить строку",
+  "defaultPageName": "Главная",
+  "dataSaved": "✅ Данные сохранены в файл!",
+  "saveError": "❌ Ошибка сохранения: ",
+  "loadError": "❌ Ошибка загрузки: ",
+  "invalidFileFormat": "Неверный формат файла",
+  "importConfirm": "Загрузить данные из файла? Текущие данные будут заменены.",
+  "dataLoaded": "✅ Данные загружены!",
+  "linkPlaceholder": "Вставьте ссылку...",
+  "descPlaceholder": "Добавьте описание...",
+  "newPagePrompt": "Название страницы:",
+  "newPageDefault": "Новая",
+  "cannotDeleteOnlyPage": "Нельзя удалить единственную страницу.",
+  "deletePageConfirm": "Удалить страницу и все данные?",
+  "deleteRowConfirm": "Удалить строку? Все данные будут удалены безвозвратно.",
+  "language": "Язык",
+  "close": "Закрыть",
+  "move": "Перетащите строку за номер. Правый клик — удалить.",
+  "permission": "Выберите папку и разрешите доступ.",
+  "missing": "Файл или папка не найдены.",
+  "browser": "Откройте в Edge или Chrome.",
+  "session": "Папка доступна только до закрытия страницы.",
+  "empty": "Заменить копию пустой библиотекой?",
+  "failed": "Не удалось выполнить операцию.",
+  "local": "Изменения сохраняются в браузере. Очистка данных браузера может удалить записи.",
+  "disk": "Выберите папку в настройках. Сохранение создаёт копию на диске. Восстановление заменяет все категории.",
+  "entries": "Записей",
+  "load": "Восстановить",
+  "live": "Предпросмотр",
+  "text": "Только текст",
+  "outside": "Открыть в браузере",
+  "blocked": "Некоторые сайты запрещают предпросмотр. Если страница не видна, откройте её в браузере.",
+  "editURL": "Изменить ссылку"
+ },
+ "en": {
+  "appTitle": "LinkVault - Link Manager",
+  "renameHint": "Double-click to rename",
+  "save": "Save",
+  "about": "About",
+  "addPageTitle": "Add page",
+  "columnLink": "Link",
+  "columnDescription": "Description",
+  "deleteRow": "Delete row",
+  "defaultPageName": "Home",
+  "dataSaved": "✅ Data saved to file!",
+  "saveError": "❌ Save error: ",
+  "loadError": "❌ Load error: ",
+  "invalidFileFormat": "Invalid file format",
+  "importConfirm": "Load data from file? Current data will be replaced.",
+  "dataLoaded": "✅ Data loaded!",
+  "linkPlaceholder": "Paste a link...",
+  "descPlaceholder": "Add a description...",
+  "newPagePrompt": "Page name:",
+  "newPageDefault": "New",
+  "cannotDeleteOnlyPage": "You cannot delete the only page.",
+  "deletePageConfirm": "Delete the page and all data?",
+  "deleteRowConfirm": "Delete row? All data will be permanently deleted.",
+  "language": "Language",
+  "close": "Close",
+  "move": "Drag the row number to move a row. Right-click it to delete.",
+  "permission": "Select a folder and allow access.",
+  "missing": "File or folder not found.",
+  "browser": "Open in Edge or Chrome.",
+  "session": "Folder access lasts only until you close this page.",
+  "empty": "Replace the backup with an empty library?",
+  "failed": "Operation failed.",
+  "local": "Changes are saved in the browser. Clearing browser data can erase your entries.",
+  "disk": "Choose a folder in Settings. Save writes a backup to disk. Restore replaces every category.",
+  "entries": "Entries",
+  "load": "Restore",
+  "live": "Preview",
+  "text": "Text only",
+  "outside": "Open in browser",
+  "blocked": "Some sites block previews. If the page is missing, open it in your browser.",
+  "editURL": "Edit link"
+ },
+ "zh": {
+  "appTitle": "LinkVault - 链接管理",
+  "save": "保存",
+  "about": "关于",
+  "addPageTitle": "添加页面",
+  "columnLink": "链接",
+  "columnDescription": "描述",
+  "deleteRow": "删除行",
+  "defaultPageName": "主页",
+  "dataSaved": "✅ 数据已保存到文件！",
+  "saveError": "❌ 保存错误：",
+  "loadError": "❌ 加载错误：",
+  "invalidFileFormat": "文件格式无效",
+  "importConfirm": "从文件加载数据？当前数据将被替换。",
+  "dataLoaded": "✅ 数据已加载！",
+  "linkPlaceholder": "粘贴链接...",
+  "descPlaceholder": "添加描述...",
+  "newPagePrompt": "页面名称：",
+  "newPageDefault": "新建",
+  "cannotDeleteOnlyPage": "不能删除唯一的页面。",
+  "deletePageConfirm": "删除页面和所有数据？",
+  "deleteRowConfirm": "删除行？所有数据将被永久删除。",
+  "language": "语言",
+  "close": "关闭",
+  "renameHint": "双击重命名",
+  "move": "拖动行号可移动行，右键点击可删除。",
+  "permission": "选择文件夹并允许访问。",
+  "missing": "找不到文件或文件夹。",
+  "browser": "请用 Edge 或 Chrome 打开。",
+  "session": "关闭页面后将失去文件夹访问权限。",
+  "empty": "用空库覆盖备份？",
+  "failed": "操作失败。",
+  "local": "更改保存在浏览器中。清除浏览器数据可能导致记录丢失。",
+  "disk": "在设置中选择文件夹。保存会在磁盘上创建备份，恢复会替换所有分类。",
+  "entries": "记录数",
+  "load": "恢复",
+  "live": "预览",
+  "text": "仅文本",
+  "outside": "在浏览器中打开",
+  "blocked": "部分网站禁止预览。若无法显示，请在浏览器中打开。",
+  "editURL": "编辑链接"
+ },
+ "hi": {
+  "appTitle": "LinkVault - लिंक प्रबंधन",
+  "save": "सहेजें",
+  "about": "परिचय",
+  "addPageTitle": "पेज जोड़ें",
+  "columnLink": "लिंक",
+  "columnDescription": "विवरण",
+  "deleteRow": "पंक्ति हटाएं",
+  "defaultPageName": "मुख्य",
+  "dataSaved": "✅ डेटा फ़ाइल में सहेजा गया!",
+  "saveError": "❌ सहेजने में त्रुटि: ",
+  "loadError": "❌ लोड त्रुटि: ",
+  "invalidFileFormat": "अमान्य फ़ाइल प्रारूप",
+  "importConfirm": "फ़ाइल से डेटा लोड करें? मौजूदा डेटा बदल दिया जाएगा।",
+  "dataLoaded": "✅ डेटा लोड हो गया!",
+  "linkPlaceholder": "लिंक पेस्ट करें...",
+  "descPlaceholder": "विवरण जोड़ें...",
+  "newPagePrompt": "पेज का नाम:",
+  "newPageDefault": "नया",
+  "cannotDeleteOnlyPage": "एकमात्र पेज हटाया नहीं जा सकता।",
+  "deletePageConfirm": "पेज और सारा डेटा हटाएं?",
+  "deleteRowConfirm": "पंक्ति हटाएं? सारा डेटा स्थायी रूप से हट जाएगा।",
+  "language": "भाषा",
+  "close": "बंद करें",
+  "renameHint": "नाम बदलने के लिए डबल-क्लिक करें",
+  "move": "पंक्ति खिसकाने के लिए उसका नंबर खींचें। हटाने के लिए राइट-क्लिक करें।",
+  "permission": "फ़ोल्डर चुनकर अनुमति दें।",
+  "missing": "फ़ाइल या फ़ोल्डर नहीं मिला।",
+  "browser": "Edge या Chrome में खोलें।",
+  "session": "फ़ोल्डर केवल पेज बंद होने तक उपलब्ध है।",
+  "empty": "बैकअप को खाली संग्रह से बदलें?",
+  "failed": "काम पूरा नहीं हुआ।",
+  "local": "बदलाव ब्राउज़र में सहेजे जाते हैं। ब्राउज़र डेटा साफ़ करने पर रिकॉर्ड मिट सकते हैं।",
+  "disk": "सेटिंग्स में फ़ोल्डर चुनें। सहेजने पर डिस्क पर बैकअप बनता है। बहाल करने पर सभी श्रेणियाँ बदल जाती हैं।",
+  "entries": "रिकॉर्ड",
+  "load": "बहाल करें",
+  "live": "पूर्वावलोकन",
+  "text": "केवल पाठ",
+  "outside": "ब्राउज़र में खोलें",
+  "blocked": "कुछ साइटें पूर्वावलोकन रोकती हैं। पेज न दिखे तो ब्राउज़र में खोलें।",
+  "editURL": "लिंक संपादित करें"
+ },
+ "es": {
+  "appTitle": "LinkVault - Gestor de enlaces",
+  "save": "Guardar",
+  "about": "Acerca de",
+  "addPageTitle": "Agregar página",
+  "columnLink": "Enlace",
+  "columnDescription": "Descripción",
+  "deleteRow": "Eliminar fila",
+  "defaultPageName": "Inicio",
+  "dataSaved": "✅ Datos guardados en el archivo.",
+  "saveError": "❌ Error al guardar: ",
+  "loadError": "❌ Error al cargar: ",
+  "invalidFileFormat": "Formato de archivo no válido",
+  "importConfirm": "¿Cargar datos desde el archivo? Los datos actuales se reemplazarán.",
+  "dataLoaded": "✅ Datos cargados.",
+  "linkPlaceholder": "Pega un enlace...",
+  "descPlaceholder": "Agrega una descripción...",
+  "newPagePrompt": "Nombre de la página:",
+  "newPageDefault": "Nueva",
+  "cannotDeleteOnlyPage": "No puedes eliminar la única página.",
+  "deletePageConfirm": "¿Eliminar la página y todos los datos?",
+  "deleteRowConfirm": "¿Eliminar fila? Todos los datos se borrarán permanentemente.",
+  "language": "Idioma",
+  "close": "Cerrar",
+  "renameHint": "Doble clic para cambiar el nombre",
+  "move": "Arrastra el número para mover la fila. Clic derecho para eliminarla.",
+  "permission": "Elige una carpeta y permite el acceso.",
+  "missing": "No se encontró el archivo o la carpeta.",
+  "browser": "Abre en Edge o Chrome.",
+  "session": "La carpeta solo estará disponible hasta cerrar la página.",
+  "empty": "¿Reemplazar la copia por una biblioteca vacía?",
+  "failed": "No se pudo completar la operación.",
+  "local": "Los cambios se guardan en el navegador. Borrar sus datos puede eliminar tus registros.",
+  "disk": "Elige una carpeta en Configuración. Guardar crea una copia en disco. Restaurar reemplaza todas las categorías.",
+  "entries": "Registros",
+  "load": "Restaurar",
+  "live": "Vista previa",
+  "text": "Solo texto",
+  "outside": "Abrir en el navegador",
+  "blocked": "Algunos sitios bloquean la vista previa. Si no ves la página, ábrela en el navegador.",
+  "editURL": "Editar enlace"
+ },
+ "ar": {
+  "appTitle": "LinkVault - إدارة الروابط",
+  "save": "حفظ",
+  "about": "حول البرنامج",
+  "addPageTitle": "إضافة صفحة",
+  "columnLink": "الرابط",
+  "columnDescription": "الوصف",
+  "deleteRow": "حذف الصف",
+  "defaultPageName": "الرئيسية",
+  "dataSaved": "✅ تم حفظ البيانات في الملف!",
+  "saveError": "❌ خطأ في الحفظ: ",
+  "loadError": "❌ خطأ في التحميل: ",
+  "invalidFileFormat": "تنسيق الملف غير صالح",
+  "importConfirm": "تحميل البيانات من الملف؟ سيتم استبدال البيانات الحالية.",
+  "dataLoaded": "✅ تم تحميل البيانات!",
+  "linkPlaceholder": "الصق رابطا...",
+  "descPlaceholder": "أضف وصفا...",
+  "newPagePrompt": "اسم الصفحة:",
+  "newPageDefault": "جديدة",
+  "cannotDeleteOnlyPage": "لا يمكن حذف الصفحة الوحيدة.",
+  "deletePageConfirm": "حذف الصفحة وكل البيانات؟",
+  "deleteRowConfirm": "حذف الصف؟ سيتم حذف كل البيانات نهائيا.",
+  "language": "اللغة",
+  "close": "إغلاق",
+  "renameHint": "انقر مرتين لتغيير الاسم",
+  "move": "اسحب رقم الصف لنقله. انقر بزر الفأرة الأيمن لحذفه.",
+  "permission": "اختر مجلدًا واسمح بالوصول.",
+  "missing": "لم يُعثر على الملف أو المجلد.",
+  "browser": "افتح في Edge أو Chrome.",
+  "session": "يتاح المجلد حتى إغلاق الصفحة فقط.",
+  "empty": "هل تريد استبدال النسخة بمكتبة فارغة؟",
+  "failed": "تعذر إتمام العملية.",
+  "local": "تُحفظ التغييرات في المتصفح. قد يؤدي مسح بياناته إلى حذف السجلات.",
+  "disk": "اختر مجلدًا في الإعدادات. ينشئ الحفظ نسخة على القرص. تحل الاستعادة محل جميع الفئات.",
+  "entries": "السجلات",
+  "load": "استعادة",
+  "live": "معاينة",
+  "text": "نص فقط",
+  "outside": "فتح في المتصفح",
+  "blocked": "تمنع بعض المواقع المعاينة. إذا لم تظهر الصفحة فافتحها في المتصفح.",
+  "editURL": "تعديل الرابط"
+ },
+ "fr": {
+  "appTitle": "LinkVault - Gestion des liens",
+  "save": "Enregistrer",
+  "about": "À propos",
+  "addPageTitle": "Ajouter une page",
+  "columnLink": "Lien",
+  "columnDescription": "Description",
+  "deleteRow": "Supprimer la ligne",
+  "defaultPageName": "Accueil",
+  "dataSaved": "✅ Données enregistrées dans le fichier.",
+  "saveError": "❌ Erreur d’enregistrement : ",
+  "loadError": "❌ Erreur de chargement : ",
+  "invalidFileFormat": "Format de fichier invalide",
+  "importConfirm": "Charger les données du fichier ? Les données actuelles seront remplacées.",
+  "dataLoaded": "✅ Données chargées.",
+  "linkPlaceholder": "Collez un lien...",
+  "descPlaceholder": "Ajoutez une description...",
+  "newPagePrompt": "Nom de la page :",
+  "newPageDefault": "Nouvelle",
+  "cannotDeleteOnlyPage": "Impossible de supprimer la seule page.",
+  "deletePageConfirm": "Supprimer la page et toutes les données ?",
+  "deleteRowConfirm": "Supprimer la ligne ? Toutes les données seront définitivement supprimées.",
+  "language": "Langue",
+  "close": "Fermer",
+  "renameHint": "Double-cliquez pour renommer",
+  "move": "Faites glisser le numéro pour déplacer la ligne. Clic droit pour la supprimer.",
+  "permission": "Choisissez un dossier et autorisez l’accès.",
+  "missing": "Fichier ou dossier introuvable.",
+  "browser": "Ouvrez dans Edge ou Chrome.",
+  "session": "Le dossier reste accessible jusqu’à la fermeture de la page.",
+  "empty": "Remplacer la sauvegarde par une bibliothèque vide ?",
+  "failed": "Échec de l’opération.",
+  "local": "Les modifications sont enregistrées dans le navigateur. Effacer ses données peut supprimer vos entrées.",
+  "disk": "Choisissez un dossier dans les paramètres. Enregistrer crée une copie sur disque. Restaurer remplace toutes les catégories.",
+  "entries": "Entrées",
+  "load": "Restaurer",
+  "live": "Aperçu",
+  "text": "Texte seul",
+  "outside": "Ouvrir dans le navigateur",
+  "blocked": "Certains sites bloquent l’aperçu. Si la page est invisible, ouvrez-la dans le navigateur.",
+  "editURL": "Modifier le lien"
+ },
+ "bn": {
+  "appTitle": "LinkVault - লিংক ব্যবস্থাপনা",
+  "save": "সংরক্ষণ",
+  "about": "সম্পর্কে",
+  "addPageTitle": "পৃষ্ঠা যোগ করুন",
+  "columnLink": "লিংক",
+  "columnDescription": "বিবরণ",
+  "deleteRow": "সারি মুছুন",
+  "defaultPageName": "হোম",
+  "dataSaved": "✅ ডেটা ফাইলে সংরক্ষিত হয়েছে!",
+  "saveError": "❌ সংরক্ষণ ত্রুটি: ",
+  "loadError": "❌ লোড ত্রুটি: ",
+  "invalidFileFormat": "ভুল ফাইল ফরম্যাট",
+  "importConfirm": "ফাইল থেকে ডেটা লোড করবেন? বর্তমান ডেটা বদলে যাবে।",
+  "dataLoaded": "✅ ডেটা লোড হয়েছে!",
+  "linkPlaceholder": "লিংক পেস্ট করুন...",
+  "descPlaceholder": "বিবরণ যোগ করুন...",
+  "newPagePrompt": "পৃষ্ঠার নাম:",
+  "newPageDefault": "নতুন",
+  "cannotDeleteOnlyPage": "একমাত্র পৃষ্ঠা মুছতে পারবেন না।",
+  "deletePageConfirm": "পৃষ্ঠা ও সব ডেটা মুছবেন?",
+  "deleteRowConfirm": "সারি মুছবেন? সব ডেটা স্থায়ীভাবে মুছে যাবে।",
+  "language": "ভাষা",
+  "close": "বন্ধ করুন",
+  "renameHint": "নাম বদলাতে ডাবল-ক্লিক করুন",
+  "move": "সারি সরাতে নম্বরটি টানুন। মুছতে ডান-ক্লিক করুন।",
+  "permission": "ফোল্ডার বেছে অনুমতি দিন।",
+  "missing": "ফাইল বা ফোল্ডার পাওয়া যায়নি।",
+  "browser": "Edge বা Chrome-এ খুলুন।",
+  "session": "পৃষ্ঠা বন্ধ হওয়া পর্যন্ত ফোল্ডার ব্যবহার করা যাবে।",
+  "empty": "খালি সংগ্রহ দিয়ে ব্যাকআপ প্রতিস্থাপন করবেন?",
+  "failed": "কাজটি সম্পন্ন হয়নি।",
+  "local": "পরিবর্তন ব্রাউজারে সংরক্ষিত হয়। ব্রাউজারের ডেটা মুছলে রেকর্ড হারাতে পারেন।",
+  "disk": "সেটিংসে ফোল্ডার বাছুন। সংরক্ষণ করলে ডিস্কে কপি তৈরি হয়। পুনরুদ্ধারে সব বিভাগ প্রতিস্থাপিত হয়।",
+  "entries": "রেকর্ড",
+  "load": "পুনরুদ্ধার",
+  "live": "প্রাকদর্শন",
+  "text": "শুধু লেখা",
+  "outside": "ব্রাউজারে খুলুন",
+  "blocked": "কিছু সাইট প্রাকদর্শন বন্ধ রাখে। পৃষ্ঠা দেখা না গেলে ব্রাউজারে খুলুন।",
+  "editURL": "লিংক সম্পাদনা"
+ },
+ "pt": {
+  "appTitle": "LinkVault - Gerenciador de links",
+  "save": "Salvar",
+  "about": "Sobre",
+  "addPageTitle": "Adicionar página",
+  "columnLink": "Link",
+  "columnDescription": "Descrição",
+  "deleteRow": "Excluir linha",
+  "defaultPageName": "Início",
+  "dataSaved": "✅ Dados salvos no arquivo!",
+  "saveError": "❌ Erro ao salvar: ",
+  "loadError": "❌ Erro ao carregar: ",
+  "invalidFileFormat": "Formato de arquivo inválido",
+  "importConfirm": "Carregar dados do arquivo? Os dados atuais serão substituídos.",
+  "dataLoaded": "✅ Dados carregados!",
+  "linkPlaceholder": "Cole um link...",
+  "descPlaceholder": "Adicione uma descrição...",
+  "newPagePrompt": "Nome da página:",
+  "newPageDefault": "Nova",
+  "cannotDeleteOnlyPage": "Não é possível excluir a única página.",
+  "deletePageConfirm": "Excluir a página e todos os dados?",
+  "deleteRowConfirm": "Excluir linha? Todos os dados serão removidos permanentemente.",
+  "language": "Idioma",
+  "close": "Fechar",
+  "renameHint": "Clique duas vezes para renomear",
+  "move": "Arraste o número para mover a linha. Clique com o botão direito para excluir.",
+  "permission": "Escolha uma pasta e permita o acesso.",
+  "missing": "Arquivo ou pasta não encontrado.",
+  "browser": "Abra no Edge ou Chrome.",
+  "session": "A pasta só estará disponível até fechar a página.",
+  "empty": "Substituir o backup por uma biblioteca vazia?",
+  "failed": "Falha na operação.",
+  "local": "As alterações ficam no navegador. Limpar os dados do navegador pode apagar seus registros.",
+  "disk": "Escolha uma pasta nas configurações. Salvar cria um backup no disco. Restaurar substitui todas as categorias.",
+  "entries": "Registros",
+  "load": "Restaurar",
+  "live": "Prévia",
+  "text": "Só texto",
+  "outside": "Abrir no navegador",
+  "blocked": "Alguns sites bloqueiam a prévia. Se a página não aparecer, abra no navegador.",
+  "editURL": "Editar link"
+ },
+ "id": {
+  "appTitle": "LinkVault - Pengelola tautan",
+  "save": "Simpan",
+  "about": "Tentang",
+  "addPageTitle": "Tambah halaman",
+  "columnLink": "Tautan",
+  "columnDescription": "Deskripsi",
+  "deleteRow": "Hapus baris",
+  "defaultPageName": "Beranda",
+  "dataSaved": "✅ Data disimpan ke file!",
+  "saveError": "❌ Kesalahan menyimpan: ",
+  "loadError": "❌ Kesalahan memuat: ",
+  "invalidFileFormat": "Format file tidak valid",
+  "importConfirm": "Muat data dari file? Data saat ini akan diganti.",
+  "dataLoaded": "✅ Data dimuat!",
+  "linkPlaceholder": "Tempel tautan...",
+  "descPlaceholder": "Tambahkan deskripsi...",
+  "newPagePrompt": "Nama halaman:",
+  "newPageDefault": "Baru",
+  "cannotDeleteOnlyPage": "Tidak dapat menghapus satu-satunya halaman.",
+  "deletePageConfirm": "Hapus halaman dan semua data?",
+  "deleteRowConfirm": "Hapus baris? Semua data akan dihapus permanen.",
+  "language": "Bahasa",
+  "close": "Tutup",
+  "renameHint": "Klik dua kali untuk mengganti nama",
+  "move": "Seret nomor untuk memindahkan baris. Klik kanan untuk menghapus.",
+  "permission": "Pilih folder dan izinkan akses.",
+  "missing": "Berkas atau folder tidak ditemukan.",
+  "browser": "Buka di Edge atau Chrome.",
+  "session": "Folder hanya tersedia sampai halaman ditutup.",
+  "empty": "Ganti cadangan dengan koleksi kosong?",
+  "failed": "Operasi gagal.",
+  "local": "Perubahan disimpan di peramban. Menghapus data peramban dapat menghapus entri Anda.",
+  "disk": "Pilih folder di pengaturan. Simpan membuat cadangan di disk. Pulihkan mengganti semua kategori.",
+  "entries": "Entri",
+  "load": "Pulihkan",
+  "live": "Pratinjau",
+  "text": "Teks saja",
+  "outside": "Buka di peramban",
+  "blocked": "Beberapa situs memblokir pratinjau. Jika halaman tidak terlihat, buka di peramban.",
+  "editURL": "Edit tautan"
+ },
+ "ur": {
+  "appTitle": "LinkVault - لنک مینیجر",
+  "save": "محفوظ کریں",
+  "about": "تعارف",
+  "addPageTitle": "صفحہ شامل کریں",
+  "columnLink": "لنک",
+  "columnDescription": "تفصیل",
+  "deleteRow": "قطار حذف کریں",
+  "defaultPageName": "مرکزی",
+  "dataSaved": "✅ ڈیٹا فائل میں محفوظ ہو گیا!",
+  "saveError": "❌ محفوظ کرنے کی خرابی: ",
+  "loadError": "❌ لوڈ کرنے کی خرابی: ",
+  "invalidFileFormat": "فائل فارمیٹ درست نہیں",
+  "importConfirm": "فائل سے ڈیٹا لوڈ کریں؟ موجودہ ڈیٹا بدل دیا جائے گا۔",
+  "dataLoaded": "✅ ڈیٹا لوڈ ہو گیا!",
+  "linkPlaceholder": "لنک پیسٹ کریں...",
+  "descPlaceholder": "تفصیل شامل کریں...",
+  "newPagePrompt": "صفحے کا نام:",
+  "newPageDefault": "نیا",
+  "cannotDeleteOnlyPage": "واحد صفحہ حذف نہیں کیا جا سکتا۔",
+  "deletePageConfirm": "صفحہ اور تمام ڈیٹا حذف کریں؟",
+  "deleteRowConfirm": "قطار حذف کریں؟ تمام ڈیٹا مستقل طور پر حذف ہو جائے گا۔",
+  "language": "زبان",
+  "close": "بند کریں",
+  "renameHint": "نام بدلنے کے لیے ڈبل کلک کریں",
+  "move": "قطار منتقل کرنے کے لیے نمبر گھسیٹیں۔ حذف کرنے کے لیے دایاں کلک کریں۔",
+  "permission": "فولڈر منتخب کریں اور رسائی دیں۔",
+  "missing": "فائل یا فولڈر نہیں ملا۔",
+  "browser": "Edge یا Chrome میں کھولیں۔",
+  "session": "فولڈر صرف صفحہ بند ہونے تک دستیاب ہے۔",
+  "empty": "خالی لائبریری سے بیک اپ بدل دیں؟",
+  "failed": "کارروائی ناکام ہوئی۔",
+  "local": "تبدیلیاں براؤزر میں محفوظ ہوتی ہیں۔ براؤزر کا ڈیٹا صاف کرنے سے ریکارڈ مٹ سکتے ہیں۔",
+  "disk": "ترتیبات میں فولڈر چنیں۔ محفوظ کرنے سے ڈسک پر نقل بنتی ہے۔ بحالی سے تمام زمرے بدل جاتے ہیں۔",
+  "entries": "ریکارڈ",
+  "load": "بحال کریں",
+  "live": "پیش منظر",
+  "text": "صرف متن",
+  "outside": "براؤزر میں کھولیں",
+  "blocked": "کچھ سائٹیں پیش منظر روکتی ہیں۔ صفحہ نظر نہ آئے تو براؤزر میں کھولیں۔",
+  "editURL": "لنک میں ترمیم کریں"
+ },
+ "de": {
+  "appTitle": "LinkVault - Linkverwaltung",
+  "renameHint": "Zum Umbenennen doppelklicken",
+  "save": "Speichern",
+  "about": "Über",
+  "addPageTitle": "Seite hinzufügen",
+  "columnLink": "Link",
+  "columnDescription": "Beschreibung",
+  "deleteRow": "Zeile löschen",
+  "defaultPageName": "Start",
+  "dataSaved": "✅ Daten in Datei gespeichert!",
+  "saveError": "❌ Fehler beim Speichern: ",
+  "loadError": "❌ Fehler beim Laden: ",
+  "invalidFileFormat": "Ungültiges Dateiformat",
+  "importConfirm": "Daten aus Datei laden? Aktuelle Daten werden ersetzt.",
+  "dataLoaded": "✅ Daten geladen!",
+  "linkPlaceholder": "Link einfügen...",
+  "descPlaceholder": "Beschreibung hinzufügen...",
+  "newPagePrompt": "Seitenname:",
+  "newPageDefault": "Neu",
+  "cannotDeleteOnlyPage": "Die einzige Seite kann nicht gelöscht werden.",
+  "deletePageConfirm": "Seite und alle Daten löschen?",
+  "deleteRowConfirm": "Zeile löschen? Alle Daten werden dauerhaft gelöscht.",
+  "language": "Sprache",
+  "close": "Schließen",
+  "move": "Zeile an der Nummer ziehen. Rechtsklick zum Löschen.",
+  "permission": "Ordner wählen und Zugriff erlauben.",
+  "missing": "Datei oder Ordner nicht gefunden.",
+  "browser": "In Edge oder Chrome öffnen.",
+  "session": "Der Ordner ist nur bis zum Schließen der Seite verfügbar.",
+  "empty": "Sicherung durch eine leere Bibliothek ersetzen?",
+  "failed": "Vorgang fehlgeschlagen.",
+  "local": "Änderungen werden im Browser gespeichert. Beim Löschen der Browserdaten können Einträge verloren gehen.",
+  "disk": "Ordner in den Einstellungen wählen. Speichern erstellt eine Sicherung auf dem Datenträger. Wiederherstellen ersetzt alle Kategorien.",
+  "entries": "Einträge",
+  "load": "Wiederherstellen",
+  "live": "Vorschau",
+  "text": "Nur Text",
+  "outside": "Im Browser öffnen",
+  "blocked": "Manche Websites blockieren die Vorschau. Öffnen Sie die Seite bei Bedarf im Browser.",
+  "editURL": "Link bearbeiten"
+ },
+ "ja": {
+  "appTitle": "LinkVault - リンク管理",
+  "save": "保存",
+  "about": "このアプリについて",
+  "addPageTitle": "ページを追加",
+  "columnLink": "リンク",
+  "columnDescription": "説明",
+  "deleteRow": "行を削除",
+  "defaultPageName": "ホーム",
+  "dataSaved": "✅ データをファイルに保存しました！",
+  "saveError": "❌ 保存エラー: ",
+  "loadError": "❌ 読み込みエラー: ",
+  "invalidFileFormat": "ファイル形式が無効です",
+  "importConfirm": "ファイルからデータを読み込みますか？現在のデータは置き換えられます。",
+  "dataLoaded": "✅ データを読み込みました！",
+  "linkPlaceholder": "リンクを貼り付け...",
+  "descPlaceholder": "説明を追加...",
+  "newPagePrompt": "ページ名:",
+  "newPageDefault": "新規",
+  "cannotDeleteOnlyPage": "唯一のページは削除できません。",
+  "deletePageConfirm": "ページとすべてのデータを削除しますか？",
+  "deleteRowConfirm": "行を削除しますか？すべてのデータが完全に削除されます。",
+  "language": "言語",
+  "close": "閉じる",
+  "renameHint": "ダブルクリックで名前を変更",
+  "move": "行番号をドラッグして移動、右クリックで削除。",
+  "permission": "フォルダーを選び、アクセスを許可してください。",
+  "missing": "ファイルまたはフォルダーが見つかりません。",
+  "browser": "Edge または Chrome で開いてください。",
+  "session": "フォルダーはページを閉じるまでのみ利用できます。",
+  "empty": "空のライブラリでバックアップを上書きしますか？",
+  "failed": "操作に失敗しました。",
+  "local": "変更はブラウザーに保存されます。ブラウザーのデータを消去すると記録が失われることがあります。",
+  "disk": "設定でフォルダーを選択します。保存するとディスクにバックアップが作成され、復元するとすべてのカテゴリが置き換わります。",
+  "entries": "件数",
+  "load": "復元",
+  "live": "プレビュー",
+  "text": "テキストのみ",
+  "outside": "ブラウザーで開く",
+  "blocked": "プレビューを許可しないサイトもあります。表示されない場合はブラウザーで開いてください。",
+  "editURL": "リンクを編集"
+ },
+ "sw": {
+  "appTitle": "LinkVault - Kidhibiti viungo",
+  "save": "Hifadhi",
+  "about": "Kuhusu",
+  "addPageTitle": "Ongeza ukurasa",
+  "columnLink": "Kiungo",
+  "columnDescription": "Maelezo",
+  "deleteRow": "Futa safu",
+  "defaultPageName": "Mwanzo",
+  "dataSaved": "✅ Data imehifadhiwa kwenye faili!",
+  "saveError": "❌ Hitilafu ya kuhifadhi: ",
+  "loadError": "❌ Hitilafu ya kupakia: ",
+  "invalidFileFormat": "Muundo wa faili si sahihi",
+  "importConfirm": "Pakia data kutoka faili? Data ya sasa itabadilishwa.",
+  "dataLoaded": "✅ Data imepakiwa!",
+  "linkPlaceholder": "Bandika kiungo...",
+  "descPlaceholder": "Ongeza maelezo...",
+  "newPagePrompt": "Jina la ukurasa:",
+  "newPageDefault": "Mpya",
+  "cannotDeleteOnlyPage": "Huwezi kufuta ukurasa pekee.",
+  "deletePageConfirm": "Futa ukurasa na data yote?",
+  "deleteRowConfirm": "Futa safu? Data yote itafutwa kabisa.",
+  "language": "Lugha",
+  "close": "Funga",
+  "renameHint": "Bofya mara mbili kubadili jina",
+  "move": "Buruta namba ili kusogeza safu. Bofya kulia kuifuta.",
+  "permission": "Chagua folda na uruhusu ufikiaji.",
+  "missing": "Faili au folda haipatikani.",
+  "browser": "Fungua katika Edge au Chrome.",
+  "session": "Folda inapatikana hadi ukurasa ufunge.",
+  "empty": "Badilisha nakala kwa maktaba tupu?",
+  "failed": "Imeshindikana kukamilisha kazi.",
+  "local": "Mabadiliko huhifadhiwa kwenye kivinjari. Kufuta data ya kivinjari kunaweza kufuta rekodi zako.",
+  "disk": "Chagua folda katika mipangilio. Kuhifadhi huunda nakala kwenye diski. Kurejesha hubadilisha kategoria zote.",
+  "entries": "Rekodi",
+  "load": "Rejesha",
+  "live": "Hakiki",
+  "text": "Maandishi pekee",
+  "outside": "Fungua kwenye kivinjari",
+  "blocked": "Baadhi ya tovuti huzuia hakiki. Ikiwa ukurasa hauonekani, ufungue kwenye kivinjari.",
+  "editURL": "Hariri kiungo"
+ },
+ "tr": {
+  "appTitle": "LinkVault - Bağlantı yöneticisi",
+  "save": "Kaydet",
+  "about": "Hakkında",
+  "addPageTitle": "Sayfa ekle",
+  "columnLink": "Bağlantı",
+  "columnDescription": "Açıklama",
+  "deleteRow": "Satırı sil",
+  "defaultPageName": "Ana sayfa",
+  "dataSaved": "✅ Veriler dosyaya kaydedildi!",
+  "saveError": "❌ Kaydetme hatası: ",
+  "loadError": "❌ Yükleme hatası: ",
+  "invalidFileFormat": "Geçersiz dosya biçimi",
+  "importConfirm": "Dosyadan veri yüklensin mi? Mevcut veriler değiştirilecek.",
+  "dataLoaded": "✅ Veriler yüklendi!",
+  "linkPlaceholder": "Bağlantı yapıştır...",
+  "descPlaceholder": "Açıklama ekle...",
+  "newPagePrompt": "Sayfa adı:",
+  "newPageDefault": "Yeni",
+  "cannotDeleteOnlyPage": "Tek sayfa silinemez.",
+  "deletePageConfirm": "Sayfa ve tüm veriler silinsin mi?",
+  "deleteRowConfirm": "Satır silinsin mi? Tüm veriler kalıcı olarak silinecek.",
+  "language": "Dil",
+  "close": "Kapat",
+  "renameHint": "Yeniden adlandırmak için çift tıklayın",
+  "move": "Satırı taşımak için numarayı sürükleyin. Silmek için sağ tıklayın.",
+  "permission": "Klasör seçip erişime izin verin.",
+  "missing": "Dosya veya klasör bulunamadı.",
+  "browser": "Edge veya Chrome ile açın.",
+  "session": "Klasöre yalnızca sayfa kapanana kadar erişilebilir.",
+  "empty": "Yedek boş kitaplıkla değiştirilsin mi?",
+  "failed": "İşlem başarısız.",
+  "local": "Değişiklikler tarayıcıya kaydedilir. Tarayıcı verilerini temizlemek kayıtlarınızı silebilir.",
+  "disk": "Ayarlardan klasör seçin. Kaydet diskte yedek oluşturur. Geri yükleme tüm kategorileri değiştirir.",
+  "entries": "Kayıtlar",
+  "load": "Geri yükle",
+  "live": "Önizleme",
+  "text": "Yalnızca metin",
+  "outside": "Tarayıcıda aç",
+  "blocked": "Bazı siteler önizlemeyi engeller. Sayfa görünmüyorsa tarayıcıda açın.",
+  "editURL": "Bağlantıyı düzenle"
+ },
+ "ko": {
+  "appTitle": "LinkVault - 링크 관리자",
+  "save": "저장",
+  "about": "정보",
+  "addPageTitle": "페이지 추가",
+  "columnLink": "링크",
+  "columnDescription": "설명",
+  "deleteRow": "행 삭제",
+  "defaultPageName": "홈",
+  "dataSaved": "✅ 데이터가 파일에 저장되었습니다!",
+  "saveError": "❌ 저장 오류: ",
+  "loadError": "❌ 불러오기 오류: ",
+  "invalidFileFormat": "잘못된 파일 형식",
+  "importConfirm": "파일에서 데이터를 불러올까요? 현재 데이터가 교체됩니다.",
+  "dataLoaded": "✅ 데이터가 불러와졌습니다!",
+  "linkPlaceholder": "링크 붙여넣기...",
+  "descPlaceholder": "설명 추가...",
+  "newPagePrompt": "페이지 이름:",
+  "newPageDefault": "새로 만들기",
+  "cannotDeleteOnlyPage": "유일한 페이지는 삭제할 수 없습니다.",
+  "deletePageConfirm": "페이지와 모든 데이터를 삭제할까요?",
+  "deleteRowConfirm": "행을 삭제할까요? 모든 데이터가 영구적으로 삭제됩니다.",
+  "language": "언어",
+  "close": "닫기",
+  "renameHint": "두 번 클릭하여 이름 변경",
+  "move": "행 번호를 끌어 이동하고 오른쪽 클릭하여 삭제하세요.",
+  "permission": "폴더를 선택하고 접근을 허용하세요.",
+  "missing": "파일이나 폴더를 찾을 수 없습니다.",
+  "browser": "Edge 또는 Chrome에서 여세요.",
+  "session": "페이지를 닫을 때까지만 폴더에 접근할 수 있습니다.",
+  "empty": "빈 라이브러리로 백업을 덮어쓸까요?",
+  "failed": "작업에 실패했습니다.",
+  "local": "변경 내용은 브라우저에 저장됩니다. 브라우저 데이터를 지우면 기록이 사라질 수 있습니다.",
+  "disk": "설정에서 폴더를 선택하세요. 저장하면 디스크에 백업이 생성됩니다. 복원하면 모든 카테고리가 교체됩니다.",
+  "entries": "기록 수",
+  "load": "복원",
+  "live": "미리보기",
+  "text": "텍스트만",
+  "outside": "브라우저에서 열기",
+  "blocked": "일부 사이트는 미리보기를 차단합니다. 페이지가 보이지 않으면 브라우저에서 여세요.",
+  "editURL": "링크 수정"
+ },
+ "it": {
+  "appTitle": "LinkVault - Gestione link",
+  "save": "Salva",
+  "about": "Informazioni",
+  "addPageTitle": "Aggiungi pagina",
+  "columnLink": "Link",
+  "columnDescription": "Descrizione",
+  "deleteRow": "Elimina riga",
+  "defaultPageName": "Home",
+  "dataSaved": "✅ Dati salvati nel file!",
+  "saveError": "❌ Errore di salvataggio: ",
+  "loadError": "❌ Errore di caricamento: ",
+  "invalidFileFormat": "Formato file non valido",
+  "importConfirm": "Caricare i dati dal file? I dati attuali saranno sostituiti.",
+  "dataLoaded": "✅ Dati caricati!",
+  "linkPlaceholder": "Incolla un link...",
+  "descPlaceholder": "Aggiungi una descrizione...",
+  "newPagePrompt": "Nome pagina:",
+  "newPageDefault": "Nuova",
+  "cannotDeleteOnlyPage": "Non puoi eliminare l’unica pagina.",
+  "deletePageConfirm": "Eliminare la pagina e tutti i dati?",
+  "deleteRowConfirm": "Eliminare la riga? Tutti i dati saranno eliminati definitivamente.",
+  "language": "Lingua",
+  "close": "Chiudi",
+  "renameHint": "Doppio clic per rinominare",
+  "move": "Trascina il numero per spostare la riga. Clic destro per eliminarla.",
+  "permission": "Scegli una cartella e autorizza l’accesso.",
+  "missing": "File o cartella non trovati.",
+  "browser": "Apri in Edge o Chrome.",
+  "session": "La cartella è accessibile solo fino alla chiusura della pagina.",
+  "empty": "Sostituire il backup con una raccolta vuota?",
+  "failed": "Operazione non riuscita.",
+  "local": "Le modifiche sono salvate nel browser. Cancellando i dati del browser puoi perdere le voci.",
+  "disk": "Scegli una cartella nelle impostazioni. Salva crea una copia su disco. Ripristina sostituisce tutte le categorie.",
+  "entries": "Voci",
+  "load": "Ripristina",
+  "live": "Anteprima",
+  "text": "Solo testo",
+  "outside": "Apri nel browser",
+  "blocked": "Alcuni siti bloccano l’anteprima. Se la pagina non appare, aprila nel browser.",
+  "editURL": "Modifica link"
+ },
+ "vi": {
+  "appTitle": "LinkVault - Quản lý liên kết",
+  "save": "Lưu",
+  "about": "Giới thiệu",
+  "addPageTitle": "Thêm trang",
+  "columnLink": "Liên kết",
+  "columnDescription": "Mô tả",
+  "deleteRow": "Xóa hàng",
+  "defaultPageName": "Trang chủ",
+  "dataSaved": "✅ Dữ liệu đã được lưu vào tệp!",
+  "saveError": "❌ Lỗi lưu: ",
+  "loadError": "❌ Lỗi tải: ",
+  "invalidFileFormat": "Định dạng tệp không hợp lệ",
+  "importConfirm": "Tải dữ liệu từ tệp? Dữ liệu hiện tại sẽ bị thay thế.",
+  "dataLoaded": "✅ Dữ liệu đã được tải!",
+  "linkPlaceholder": "Dán liên kết...",
+  "descPlaceholder": "Thêm mô tả...",
+  "newPagePrompt": "Tên trang:",
+  "newPageDefault": "Mới",
+  "cannotDeleteOnlyPage": "Không thể xóa trang duy nhất.",
+  "deletePageConfirm": "Xóa trang và toàn bộ dữ liệu?",
+  "deleteRowConfirm": "Xóa hàng? Toàn bộ dữ liệu sẽ bị xóa vĩnh viễn.",
+  "language": "Ngôn ngữ",
+  "close": "Đóng",
+  "renameHint": "Nhấp đúp để đổi tên",
+  "move": "Kéo số hàng để di chuyển. Nhấp chuột phải để xóa.",
+  "permission": "Chọn thư mục và cho phép truy cập.",
+  "missing": "Không tìm thấy tệp hoặc thư mục.",
+  "browser": "Mở bằng Edge hoặc Chrome.",
+  "session": "Chỉ có thể truy cập thư mục đến khi đóng trang.",
+  "empty": "Thay bản sao bằng thư viện trống?",
+  "failed": "Thao tác thất bại.",
+  "local": "Thay đổi được lưu trong trình duyệt. Xóa dữ liệu trình duyệt có thể làm mất bản ghi.",
+  "disk": "Chọn thư mục trong cài đặt. Lưu tạo bản sao trên đĩa. Khôi phục thay thế mọi danh mục.",
+  "entries": "Bản ghi",
+  "load": "Khôi phục",
+  "live": "Xem trước",
+  "text": "Chỉ văn bản",
+  "outside": "Mở trong trình duyệt",
+  "blocked": "Một số trang chặn xem trước. Nếu không thấy trang, hãy mở trong trình duyệt.",
+  "editURL": "Sửa liên kết"
+ },
+ "fa": {
+  "appTitle": "LinkVault - مدیریت لینک‌ها",
+  "save": "ذخیره",
+  "about": "درباره",
+  "addPageTitle": "افزودن صفحه",
+  "columnLink": "لینک",
+  "columnDescription": "توضیح",
+  "deleteRow": "حذف ردیف",
+  "defaultPageName": "خانه",
+  "dataSaved": "✅ داده‌ها در فایل ذخیره شدند!",
+  "saveError": "❌ خطای ذخیره: ",
+  "loadError": "❌ خطای بارگذاری: ",
+  "invalidFileFormat": "فرمت فایل نامعتبر است",
+  "importConfirm": "داده‌ها از فایل بارگذاری شوند؟ داده‌های فعلی جایگزین می‌شوند.",
+  "dataLoaded": "✅ داده‌ها بارگذاری شدند!",
+  "linkPlaceholder": "لینک را بچسبانید...",
+  "descPlaceholder": "توضیح اضافه کنید...",
+  "newPagePrompt": "نام صفحه:",
+  "newPageDefault": "جدید",
+  "cannotDeleteOnlyPage": "تنها صفحه را نمی‌توان حذف کرد.",
+  "deletePageConfirm": "صفحه و همه داده‌ها حذف شوند؟",
+  "deleteRowConfirm": "ردیف حذف شود؟ همه داده‌ها برای همیشه حذف می‌شوند.",
+  "language": "زبان",
+  "close": "بستن",
+  "renameHint": "برای تغییر نام دوبار کلیک کنید",
+  "move": "شمارهٔ ردیف را برای جابه‌جایی بکشید. برای حذف راست‌کلیک کنید.",
+  "permission": "پوشه را انتخاب کنید و اجازهٔ دسترسی بدهید.",
+  "missing": "فایل یا پوشه پیدا نشد.",
+  "browser": "در Edge یا Chrome باز کنید.",
+  "session": "پوشه فقط تا زمان بستن صفحه در دسترس است.",
+  "empty": "نسخهٔ پشتیبان با کتابخانهٔ خالی جایگزین شود؟",
+  "failed": "عملیات انجام نشد.",
+  "local": "تغییرات در مرورگر ذخیره می‌شوند. پاک کردن داده‌های مرورگر ممکن است رکوردها را حذف کند.",
+  "disk": "در تنظیمات پوشه را انتخاب کنید. ذخیره، نسخه‌ای روی دیسک می‌سازد. بازیابی همهٔ دسته‌ها را جایگزین می‌کند.",
+  "entries": "رکوردها",
+  "load": "بازیابی",
+  "live": "پیش‌نمایش",
+  "text": "فقط متن",
+  "outside": "باز کردن در مرورگر",
+  "blocked": "برخی سایت‌ها پیش‌نمایش را مسدود می‌کنند. اگر صفحه دیده نمی‌شود آن را در مرورگر باز کنید.",
+  "editURL": "ویرایش پیوند"
+ },
+ "pl": {
+  "appTitle": "LinkVault - Menedżer linków",
+  "save": "Zapisz",
+  "about": "O programie",
+  "addPageTitle": "Dodaj stronę",
+  "columnLink": "Link",
+  "columnDescription": "Opis",
+  "deleteRow": "Usuń wiersz",
+  "defaultPageName": "Główna",
+  "dataSaved": "✅ Dane zapisane do pliku!",
+  "saveError": "❌ Błąd zapisu: ",
+  "loadError": "❌ Błąd ładowania: ",
+  "invalidFileFormat": "Nieprawidłowy format pliku",
+  "importConfirm": "Wczytać dane z pliku? Obecne dane zostaną zastąpione.",
+  "dataLoaded": "✅ Dane wczytane!",
+  "linkPlaceholder": "Wklej link...",
+  "descPlaceholder": "Dodaj opis...",
+  "newPagePrompt": "Nazwa strony:",
+  "newPageDefault": "Nowa",
+  "cannotDeleteOnlyPage": "Nie można usunąć jedynej strony.",
+  "deletePageConfirm": "Usunąć stronę i wszystkie dane?",
+  "deleteRowConfirm": "Usunąć wiersz? Wszystkie dane zostaną trwale usunięte.",
+  "language": "Język",
+  "close": "Zamknij",
+  "renameHint": "Kliknij dwukrotnie, aby zmienić nazwę",
+  "move": "Przeciągnij numer, aby przenieść wiersz. Kliknij prawym przyciskiem, aby usunąć.",
+  "permission": "Wybierz folder i zezwól na dostęp.",
+  "missing": "Nie znaleziono pliku lub folderu.",
+  "browser": "Otwórz w Edge lub Chrome.",
+  "session": "Folder jest dostępny tylko do zamknięcia strony.",
+  "empty": "Zastąpić kopię pustą biblioteką?",
+  "failed": "Operacja nie powiodła się.",
+  "local": "Zmiany są zapisywane w przeglądarce. Wyczyszczenie jej danych może usunąć wpisy.",
+  "disk": "Wybierz folder w ustawieniach. Zapis tworzy kopię na dysku. Przywracanie zastępuje wszystkie kategorie.",
+  "entries": "Wpisy",
+  "load": "Przywróć",
+  "live": "Podgląd",
+  "text": "Tylko tekst",
+  "outside": "Otwórz w przeglądarce",
+  "blocked": "Niektóre witryny blokują podgląd. Jeśli strona się nie wyświetla, otwórz ją w przeglądarce.",
+  "editURL": "Edytuj link"
+ },
+ "uk": {
+  "appTitle": "LinkVault - Керування посиланнями",
+  "renameHint": "Двічі натисніть, щоб перейменувати",
+  "save": "Зберегти",
+  "about": "Про програму",
+  "addPageTitle": "Додати сторінку",
+  "columnLink": "Посилання",
+  "columnDescription": "Опис",
+  "deleteRow": "Видалити рядок",
+  "defaultPageName": "Головна",
+  "dataSaved": "✅ Дані збережено у файл!",
+  "saveError": "❌ Помилка збереження: ",
+  "loadError": "❌ Помилка завантаження: ",
+  "invalidFileFormat": "Неправильний формат файлу",
+  "importConfirm": "Завантажити дані з файлу? Поточні дані буде замінено.",
+  "dataLoaded": "✅ Дані завантажено!",
+  "linkPlaceholder": "Вставте посилання...",
+  "descPlaceholder": "Додайте опис...",
+  "newPagePrompt": "Назва сторінки:",
+  "newPageDefault": "Нова",
+  "cannotDeleteOnlyPage": "Не можна видалити єдину сторінку.",
+  "deletePageConfirm": "Видалити сторінку та всі дані?",
+  "deleteRowConfirm": "Видалити рядок? Усі дані буде видалено назавжди.",
+  "language": "Мова",
+  "close": "Закрити",
+  "move": "Перетягніть рядок за номер. Правий клік — видалити.",
+  "permission": "Виберіть папку й дозвольте доступ.",
+  "missing": "Файл або папку не знайдено.",
+  "browser": "Відкрийте в Edge або Chrome.",
+  "session": "Папка доступна лише до закриття сторінки.",
+  "empty": "Замінити копію порожньою бібліотекою?",
+  "failed": "Операцію не виконано.",
+  "local": "Зміни зберігаються у браузері. Очищення його даних може видалити записи.",
+  "disk": "Виберіть папку в налаштуваннях. Збереження створює копію на диску. Відновлення замінює всі категорії.",
+  "entries": "Записів",
+  "load": "Відновити",
+  "live": "Перегляд",
+  "text": "Лише текст",
+  "outside": "Відкрити в браузері",
+  "blocked": "Деякі сайти блокують перегляд. Якщо сторінку не видно, відкрийте її в браузері.",
+  "editURL": "Змінити посилання"
+ },
+ "nl": {
+  "appTitle": "LinkVault - Linkbeheer",
+  "save": "Opslaan",
+  "about": "Over",
+  "addPageTitle": "Pagina toevoegen",
+  "columnLink": "Link",
+  "columnDescription": "Beschrijving",
+  "deleteRow": "Rij verwijderen",
+  "defaultPageName": "Start",
+  "dataSaved": "✅ Gegevens opgeslagen in bestand!",
+  "saveError": "❌ Fout bij opslaan: ",
+  "loadError": "❌ Fout bij laden: ",
+  "invalidFileFormat": "Ongeldig bestandsformaat",
+  "importConfirm": "Gegevens uit bestand laden? Huidige gegevens worden vervangen.",
+  "dataLoaded": "✅ Gegevens geladen!",
+  "linkPlaceholder": "Plak een link...",
+  "descPlaceholder": "Voeg een beschrijving toe...",
+  "newPagePrompt": "Paginanaam:",
+  "newPageDefault": "Nieuw",
+  "cannotDeleteOnlyPage": "Je kunt de enige pagina niet verwijderen.",
+  "deletePageConfirm": "Pagina en alle gegevens verwijderen?",
+  "deleteRowConfirm": "Rij verwijderen? Alle gegevens worden permanent verwijderd.",
+  "language": "Taal",
+  "close": "Sluiten",
+  "renameHint": "Dubbelklik om de naam te wijzigen",
+  "move": "Sleep het nummer om de rij te verplaatsen. Rechtsklik om te verwijderen.",
+  "permission": "Kies een map en sta toegang toe.",
+  "missing": "Bestand of map niet gevonden.",
+  "browser": "Open in Edge of Chrome.",
+  "session": "De map is alleen toegankelijk tot de pagina sluit.",
+  "empty": "Back-up vervangen door een lege bibliotheek?",
+  "failed": "Bewerking mislukt.",
+  "local": "Wijzigingen worden in de browser opgeslagen. Het wissen van browsergegevens kan je items verwijderen.",
+  "disk": "Kies een map in de instellingen. Opslaan maakt een kopie op schijf. Herstellen vervangt alle categorieën.",
+  "entries": "Items",
+  "load": "Herstellen",
+  "live": "Voorbeeld",
+  "text": "Alleen tekst",
+  "outside": "Openen in browser",
+  "blocked": "Sommige sites blokkeren voorbeelden. Open de pagina in de browser als deze niet verschijnt.",
+  "editURL": "Link bewerken"
+ }
+};
+const languageNames = {
+            ru: 'Русский', en: 'English', zh: '中文', hi: 'हिन्दी', es: 'Español',
+            ar: 'العربية', fr: 'Français', bn: 'বাংলা', pt: 'Português', id: 'Bahasa Indonesia',
+            ur: 'اردو', de: 'Deutsch', ja: '日本語', sw: 'Kiswahili', tr: 'Türkçe',
+            ko: '한국어', it: 'Italiano', vi: 'Tiếng Việt', fa: 'فارسی', pl: 'Polski',
+            uk: 'Українська', nl: 'Nederlands'
+        };
+        let currentLang = translations[localStorage.getItem(LANG_KEY)] ? localStorage.getItem(LANG_KEY) : 'ru';
+        function t(key) {
+            return translations[currentLang][key];
+        }
+        function initLanguageSelect() {
+            const select = document.getElementById('languageSelect');
+            if (!select || select.options.length) return;
+            Object.keys(languageNames).forEach(code => {
+                const option = document.createElement('option');
+                option.value = code;
+                option.textContent = languageNames[code];
+                select.appendChild(option);
+            });
+        }
+        function applyTranslations() {
+            document.documentElement.lang = currentLang;
+            document.documentElement.dir = ['ar', 'fa', 'ur'].includes(currentLang) ? 'rtl' : 'ltr';
+            document.title = t('appTitle');
+            el('languageSelect').title=t('language');
+            el('languageSelect').setAttribute('aria-label',t('language'));
+            const close=el('prefs').querySelector('header button');
+            close.title=t('close');close.setAttribute('aria-label',t('close'));
+            el('notification').classList.remove('show');
+            if(!el('saveFailure').hidden)el('saveFailure').textContent=t('saveError')+t('failed');
+            document.querySelector('meta[name=description]').content=t('appTitle');
+            
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                el.textContent = t(el.dataset.i18n);
+            });
+            document.querySelectorAll('[data-i18n-title]').forEach(el => {
+                el.title = t(el.dataset.i18nTitle);
+            });
+            const select = document.getElementById('languageSelect');
+            if (select) select.value = currentLang;updateView();
+        }
+        function setLanguage(lang, shouldRender = true) {
+            if (!translations[lang]) return;
+            currentLang = lang;
+            localStorage.setItem(LANG_KEY, lang);
+            initLanguageSelect();
+            applyTranslations();displayStorage();
+            if (shouldRender) {
+                renderTabs();
+                renderTable();
+            }
+        }
+        const stores=['catalog','positions','items'];
+function request(q){return new Promise((ok,no)=>{q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)})}
+let pendingWrites=0;
+function guardExit(e){e.preventDefault();e.returnValue=''}
+function write(fn){
+ if(++pendingWrites===1)window.addEventListener('beforeunload',guardExit);
+ return new Promise((ok,no)=>{
+  const tx=db.transaction(stores,'readwrite',{durability:'strict'});
+  tx.oncomplete=()=>ok();tx.onabort=()=>no(tx.error||Error());
+  try{fn(...stores.map(k=>tx.objectStore(k)))}catch(e){tx.abort();no(e)}
+ }).finally(()=>{if(--pendingWrites===0)window.removeEventListener('beforeunload',guardExit)});
+}
+function fail(e){
+ const box=el('saveFailure');box.hidden=false;box.textContent=t('saveError')+problem(e);
+}
+function header(p){
+ const {id,name,custom,nameKey}=p;
+ return {id,name,custom,nameKey,count:p.count};
+}
+function pack(p){
+ const rows=p.rows.filter(filled);
+ const meta={...header(p),count:rows.length};
+ const keys=rows.map((r,i)=>i+1);
+ keys.push(keys.length+1);
+ return {meta,keys,rows};
+}
+function insert(cat,pos,items,{meta,keys,rows}){
+ cat.put(meta);pos.put({keys,next:keys.length+1},meta.id);
+ rows.forEach((r,i)=>items.put({...r,page:meta.id,number:i+1}));
+}
+async function replaceLibrary(list){
+ await write((cat,pos,items)=>{
+  cat.clear();pos.clear();items.clear();
+  for(const p of list)insert(cat,pos,items,pack(p));
+ });
+}
+async function initDB(){
+ const q=indexedDB.open('LinkVaultCompact',1);
+ q.onupgradeneeded=()=>{
+  const d=q.result;
+  d.createObjectStore('catalog',{keyPath:'id'});d.createObjectStore('positions');d.createObjectStore('migration');
+  d.createObjectStore('items',{keyPath:['page','number']}).createIndex('address',['page','link']);
+ };
+ db=await request(q);
+ const marker='done';
+ if(await request(db.transaction('migration').objectStore('migration').get(marker)))return;
+ await replaceLibrary([]);
+ // Copy text only. Never change the previous database.
+ if((await indexedDB.databases()).some(x=>x.name==='LinkVaultWindowed')){
+  const old=await request(indexedDB.open('LinkVaultWindowed'));
+  try{
+   if(old.objectStoreNames.contains('catalog')){
+    const prior=await request(old.transaction('catalog').objectStore('catalog').getAll());
+    for(const meta of prior){
+     const tx=old.transaction(['positions','items']);
+     const order=request(tx.objectStore('positions').get(meta.id));
+     const records=new Map();
+     await new Promise((ok,no)=>{
+      const q=tx.objectStore('items').openCursor(IDBKeyRange.bound([meta.id,0],[meta.id,Number.MAX_SAFE_INTEGER]));
+      q.onerror=()=>no(q.error);
+      q.onsuccess=()=>{
+       const c=q.result;if(!c)return ok();
+       const {number,link,desc}=c.value;
+       records.set(number,{link,desc});c.continue();
+      };
+     });
+     const {keys}=await order;
+     const rows=keys.map((k,i)=>{
+      const r=records.get(Math.abs(k));
+      if(!r&&i<keys.length-1)throw Error();
+      return r||createEmptyRow();
+     });
+     await write((cat,pos,items)=>insert(cat,pos,items,pack({...meta,rows})));
+    }
+   }
+  }finally{old.close()}
+ }
+ await request(db.transaction('migration','readwrite').objectStore('migration').put(true,marker));
+}
+function catalog(){return request(db.transaction('catalog').objectStore('catalog').getAll())}
+async function loadPages(){
+ const tx=db.transaction(stores);
+ const [all,positions,items]=await Promise.all(stores.map(k=>request(tx.objectStore(k).getAll())));
+ const byPage=new Map(all.map(p=>[p.id,new Map()]));
+ for(const r of items)byPage.get(r.page).set(r.number,r);
+ return all.map((p,i)=>{
+  const {count,...meta}=p;
+  const rows=positions[i].keys.map((k,j)=>{
+   const r=byPage.get(p.id).get(Math.abs(k));
+   if(!r){if(j!==positions[i].keys.length-1)throw Error();return createEmptyRow()}
+   return {link:r.link,desc:r.desc};
+  });
+  return {...meta,rows};
+ });
+}
+function savePage(p){
+ if(!p.keys&&p.rows){
+  const packed=pack(p);p.count=packed.meta.count;delete p.rows;
+  return write((c,o,i)=>insert(c,o,i,packed));
+ }
+ return write(cat=>cat.put(header(p)));
+}
+function position(p,store){store.put({keys:p.keys,next:p.next},p.id)}
+function commit(p,r){
+ const idx=p.rows.indexOf(r);
+ if(idx<0)return;
+ const key=Math.abs(p.keys[idx]),signed=key;
+ const changed=p.keys[idx]!==signed;
+ p.keys[idx]=signed;
+ const full=filled(r),delta=Number(full)-Number(r._full);
+ r._full=full;p.count+=delta;
+ const extended=idx===p.keys.length-1&&full;
+ if(extended){p.keys.push(p.next++);p.rows.push(blank());p.loaded?.add(p.keys.length-1)}
+ const update=extended||changed;
+ const result=write((cat,pos,items)=>{
+  items.put({page:p.id,number:key,link:r.link,desc:r.desc});
+  if(update)position(p,pos);
+  if(delta)cat.put(header(p));
+ }).catch(fail);
+ if(update&&p.id===activePageId){refreshWindow()}
+ return result;
+}
+function blank(){return {...createEmptyRow(),_full:false}}
+let pages = [];
+        let activePageId = null;
+        let contextRowIdx = null;
+        let dragSrcIdx = null;
+        function isDefaultPageName(name) {
+            return Object.values(translations).some(lang => lang.defaultPageName === name);
+        }
+        function createEmptyRow() {
+            return { link: '', desc: '' };
+        }
+        // Приводит страницу из базы или резервной копии к текущему формату,
+        // чтобы ранее сохранённые ссылки открывались без ошибок.
+        function normalizePage(page, index = 0) {
+            const source = (page && typeof page === 'object') ? page : {};
+            const normalized = {
+                id: (typeof source.id === 'string' && source.id) ? source.id : 'p_' + Date.now() + '_' + index,
+                name: (typeof source.name === 'string' && source.name.trim()) ? source.name.trim() : t('defaultPageName'),
+                rows: []
+            };
+            if(source.custom)normalized.custom=true;
+            if (!source.custom && source.nameKey==="defaultPageName") {
+                normalized.nameKey = source.nameKey;
+            }
+            const rows = Array.isArray(source.rows) ? source.rows : [];
+            rows.forEach(row => {
+                const r = (row && typeof row === 'object') ? row : {};
+                const link = typeof r.link === 'string' ? r.link : '';
+                const desc = typeof r.desc === 'string' ? r.desc : '';
+                if(link||desc)normalized.rows.push({link,desc});
+            });
+            normalized.rows.push(createEmptyRow());
+            return normalized;
+        }
+        document.addEventListener('DOMContentLoaded', async () => {
+            setLanguage(currentLang, false);
+            try {
+                await (navigator.locks?navigator.locks.request('LinkVault05-init',initDB):initDB());
+                prefsDB=await new Promise((ok,no)=>{
+                  const req=indexedDB.open('LinkVaultPreferences',1);
+                  req.onupgradeneeded=()=>req.result.createObjectStore('prefs');
+                  req.onsuccess=()=>ok(req.result);req.onerror=()=>no(req.error);
+                });
+                rootFolder=await settings();if(!rootFolder||rootFolder.native)rootFolder=portable;displayStorage();
+                pages=await catalog();
+ if(!pages.length){
+ const def={id:'p_'+Date.now(),name:t('defaultPageName'),nameKey:'defaultPageName',rows:[createEmptyRow()]};
+ await savePage(def);pages=[def];
+ }
+ ready=true; schedule();inspectFolder(); activePageId = pages.find(p=>p.id===localStorage.getItem(lastKey))?.id||pages[0].id;
+                renderTabs();
+                renderTable();
+            } catch (err) {
+                showNotification(t('loadError') + problem(err), true);
+            }
+        });
+        // === ОТКРЫТЬ О ПРОГРАММЕ ===
+        function openAbout(){el('guide').showModal()}
+function problem(e){
+ if(e.name==='NotFoundError')return t('missing');
+ if(['NotAllowedError','SecurityError'].includes(e.name))return t('permission');
+ if(e.name==='SyntaxError'||e.name==='InvalidCharacterError')return t('invalidFileFormat');
+ return ['permission','browser','missing','invalidFileFormat'].map(t).includes(e.message)?e.message:t('failed');
+}
+let rootFolder,ready=false,busy=false;
+const directoryName='LinkVault_Data', legacyName='LinkVault_data.json';
+function settings(value){
+ return new Promise((resolve,reject)=>{
+  const tx=prefsDB.transaction('prefs',value?'readwrite':'readonly');
+  const st=tx.objectStore('prefs');
+  const op=value?st.put(value,'folder'):st.get('folder');
+  tx.oncomplete=()=>resolve(op.result);tx.onabort=()=>reject(tx.error);
+ });
+}
+const el=id=>document.getElementById(id);
+const wording={
+ "ru": [
+  "Настройки",
+  "Папка резервных копий",
+  "Последняя копия",
+  "Нет данных",
+  "Автоматическое резервное копирование",
+  "Интервал",
+  "мин",
+  "Работает, пока открыт LinkVault. Пустая библиотека не заменяет копию автоматически.",
+  "Перенос библиотеки",
+  "Ссылка · Описание → JSON",
+  "Экспорт JSON",
+  "Настройки сохраняются сразу",
+  "Готово",
+  "Автокопирование приостановлено. Проверьте папку и нажмите «Сохранить».",
+  "Выбрать папку",
+  "Импорт JSON",
+  "Папка пока не выбрана",
+  "Восстановить"
+ ],
+ "en": [
+  "Settings",
+  "Backup folder",
+  "Last backup",
+  "No data",
+  "Automatic backups",
+  "Interval",
+  "min",
+  "Runs while LinkVault is open. An empty library never overwrites a backup automatically.",
+  "Transfer library",
+  "Link · Description → JSON",
+  "Export JSON",
+  "Settings saved automatically",
+  "Done",
+  "Backup paused. Check the folder and click Save.",
+  "Choose folder",
+  "Import JSON",
+  "No folder selected",
+  "Restore"
+ ],
+ "de": [
+  "Einstellungen",
+  "Sicherungsordner",
+  "Letzte Sicherung",
+  "Keine Angaben",
+  "Automatische Sicherung",
+  "Intervall",
+  "Min.",
+  "Nur bei geöffnetem LinkVault. Eine leere Bibliothek überschreibt die Sicherung nicht automatisch.",
+  "Bibliothek übertragen",
+  "Link · Beschreibung → JSON",
+  "JSON exportieren",
+  "Änderungen werden sofort gespeichert",
+  "Fertig",
+  "Sicherung pausiert. Ordner prüfen und auf Speichern klicken.",
+  "Ordner wählen",
+  "JSON importieren",
+  "Kein Ordner ausgewählt",
+  "Wiederherstellen"
+ ],
+ "zh": [
+  "设置",
+  "备份文件夹",
+  "上次备份",
+  "暂无数据",
+  "自动备份",
+  "间隔",
+  "分钟",
+  "仅在 LinkVault 打开时运行。空库不会自动覆盖备份。",
+  "迁移资料库",
+  "链接 · 描述 → JSON",
+  "导出 JSON",
+  "设置自动保存",
+  "完成",
+  "自动备份已暂停。请检查文件夹并点击保存。",
+  "选择文件夹",
+  "导入 JSON",
+  "尚未选择文件夹",
+  "恢复"
+ ],
+ "hi": [
+  "सेटिंग्स",
+  "बैकअप फ़ोल्डर",
+  "पिछला बैकअप",
+  "जानकारी नहीं",
+  "अपने आप बैकअप लें",
+  "अंतराल",
+  "मिनट",
+  "केवल LinkVault खुले रहने पर चलता है। खाली संग्रह पुराने बैकअप को अपने आप नहीं बदलता।",
+  "संग्रह स्थानांतरण",
+  "लिंक · विवरण → JSON",
+  "JSON निर्यात",
+  "सेटिंग्स तुरंत सहेजी जाती हैं",
+  "हो गया",
+  "बैकअप रुका है। फ़ोल्डर जाँचें और सहेजें दबाएँ।",
+  "फ़ोल्डर चुनें",
+  "JSON आयात",
+  "फ़ोल्डर नहीं चुना गया",
+  "बहाल करें"
+ ],
+ "es": [
+  "Configuración",
+  "Carpeta de copias",
+  "Última copia",
+  "Sin datos",
+  "Copia automática",
+  "Intervalo",
+  "min",
+  "Solo funciona con LinkVault abierto. Una biblioteca vacía no sobrescribe la copia automáticamente.",
+  "Transferir biblioteca",
+  "Enlace · Descripción → JSON",
+  "Exportar JSON",
+  "Los ajustes se guardan al instante",
+  "Listo",
+  "Copia en pausa. Revisa la carpeta y pulsa Guardar.",
+  "Elegir carpeta",
+  "Importar JSON",
+  "Sin carpeta seleccionada",
+  "Restaurar"
+ ],
+ "ar": [
+  "الإعدادات",
+  "مجلد النسخ الاحتياطية",
+  "آخر نسخة",
+  "لا توجد بيانات",
+  "نسخ احتياطي تلقائي",
+  "الفاصل الزمني",
+  "دقيقة",
+  "يعمل فقط عندما يكون LinkVault مفتوحًا. لا تُستبدل النسخة تلقائيًا بمكتبة فارغة.",
+  "نقل المكتبة",
+  "الرابط · الوصف → JSON",
+  "تصدير JSON",
+  "تُحفظ الإعدادات فورًا",
+  "تم",
+  "توقف النسخ مؤقتًا. تحقق من المجلد واضغط على حفظ.",
+  "اختر مجلدًا",
+  "استيراد JSON",
+  "لم يُحدَّد مجلد",
+  "استعادة"
+ ],
+ "fr": [
+  "Paramètres",
+  "Dossier de sauvegarde",
+  "Dernière sauvegarde",
+  "Aucune donnée",
+  "Sauvegarde automatique",
+  "Intervalle",
+  "min",
+  "Fonctionne quand LinkVault est ouvert. Une bibliothèque vide ne remplace jamais automatiquement la sauvegarde.",
+  "Transférer la bibliothèque",
+  "Lien · Description → JSON",
+  "Exporter en JSON",
+  "Paramètres enregistrés immédiatement",
+  "Terminé",
+  "Sauvegarde en pause. Vérifiez le dossier et cliquez sur Enregistrer.",
+  "Choisir un dossier",
+  "Importer un JSON",
+  "Aucun dossier choisi",
+  "Restaurer"
+ ],
+ "bn": [
+  "সেটিংস",
+  "ব্যাকআপ ফোল্ডার",
+  "শেষ ব্যাকআপ",
+  "তথ্য নেই",
+  "স্বয়ংক্রিয় ব্যাকআপ",
+  "ব্যবধান",
+  "মিনিট",
+  "শুধু LinkVault খোলা থাকলে চলে। খালি সংগ্রহ স্বয়ংক্রিয়ভাবে ব্যাকআপ প্রতিস্থাপন করে না।",
+  "সংগ্রহ স্থানান্তর",
+  "লিংক · বিবরণ → JSON",
+  "JSON রপ্তানি",
+  "সেটিংস সঙ্গে সঙ্গে সংরক্ষিত হয়",
+  "সম্পন্ন",
+  "ব্যাকআপ স্থগিত। ফোল্ডার পরীক্ষা করে সংরক্ষণ চাপুন।",
+  "ফোল্ডার বাছুন",
+  "JSON আমদানি",
+  "ফোল্ডার বাছা হয়নি",
+  "পুনরুদ্ধার"
+ ],
+ "pt": [
+  "Configurações",
+  "Pasta de backup",
+  "Último backup",
+  "Sem dados",
+  "Backup automático",
+  "Intervalo",
+  "min",
+  "Funciona com o LinkVault aberto. Uma biblioteca vazia não substitui o backup automaticamente.",
+  "Transferir biblioteca",
+  "Link · Descrição → JSON",
+  "Exportar JSON",
+  "Alterações salvas na hora",
+  "Concluir",
+  "Backup pausado. Verifique a pasta e clique em Salvar.",
+  "Escolher pasta",
+  "Importar JSON",
+  "Nenhuma pasta selecionada",
+  "Restaurar"
+ ],
+ "id": [
+  "Pengaturan",
+  "Folder cadangan",
+  "Cadangan terakhir",
+  "Belum ada data",
+  "Pencadangan otomatis",
+  "Interval",
+  "menit",
+  "Hanya berjalan saat LinkVault terbuka. Koleksi kosong tidak menimpa cadangan secara otomatis.",
+  "Pindahkan koleksi",
+  "Tautan · Deskripsi → JSON",
+  "Ekspor JSON",
+  "Pengaturan langsung disimpan",
+  "Selesai",
+  "Pencadangan dijeda. Periksa folder dan klik Simpan.",
+  "Pilih folder",
+  "Impor JSON",
+  "Folder belum dipilih",
+  "Pulihkan"
+ ],
+ "ur": [
+  "ترتیبات",
+  "بیک اپ فولڈر",
+  "آخری بیک اپ",
+  "معلومات نہیں",
+  "خودکار بیک اپ",
+  "وقفہ",
+  "منٹ",
+  "صرف LinkVault کھلا ہونے پر کام کرتا ہے۔ خالی لائبریری خود بخود بیک اپ کی جگہ نہیں لیتی۔",
+  "لائبریری منتقل کریں",
+  "لنک · تفصیل → JSON",
+  "JSON برآمد کریں",
+  "ترتیبات فوراً محفوظ ہوتی ہیں",
+  "مکمل",
+  "بیک اپ رکا ہوا ہے۔ فولڈر چیک کریں اور محفوظ کریں دبائیں۔",
+  "فولڈر منتخب کریں",
+  "JSON درآمد کریں",
+  "فولڈر منتخب نہیں کیا گیا",
+  "بحال کریں"
+ ],
+ "ja": [
+  "設定",
+  "バックアップ先",
+  "前回のバックアップ",
+  "データなし",
+  "自動バックアップ",
+  "間隔",
+  "分",
+  "LinkVault を開いている間だけ動作します。空のライブラリで自動的に上書きすることはありません。",
+  "ライブラリの移行",
+  "リンク · 説明 → JSON",
+  "JSON を書き出す",
+  "設定はすぐに保存されます",
+  "完了",
+  "自動バックアップを停止中です。フォルダーを確認して保存してください。",
+  "フォルダーを選択",
+  "JSON を読み込む",
+  "未選択",
+  "復元"
+ ],
+ "sw": [
+  "Mipangilio",
+  "Folda ya nakala rudufu",
+  "Nakala ya mwisho",
+  "Hakuna data",
+  "Hifadhi nakala kiotomatiki",
+  "Muda",
+  "dakika",
+  "Hufanya kazi LinkVault ikiwa wazi. Maktaba tupu haibadilishi nakala kiotomatiki.",
+  "Hamisha maktaba",
+  "Kiungo · Maelezo → JSON",
+  "Hamisha JSON",
+  "Mipangilio huhifadhiwa mara moja",
+  "Tayari",
+  "Uwekaji nakala umesitishwa. Kagua folda na ubofye Hifadhi.",
+  "Chagua folda",
+  "Leta JSON",
+  "Hakuna folda iliyochaguliwa",
+  "Rejesha"
+ ],
+ "tr": [
+  "Ayarlar",
+  "Yedekleme klasörü",
+  "Son yedek",
+  "Veri yok",
+  "Otomatik yedekleme",
+  "Aralık",
+  "dk",
+  "Yalnızca LinkVault açıkken çalışır. Boş kitaplık yedeğin üzerine otomatik olarak yazılmaz.",
+  "Kitaplığı aktar",
+  "Bağlantı · Açıklama → JSON",
+  "JSON dışa aktar",
+  "Ayarlar hemen kaydedilir",
+  "Bitti",
+  "Yedekleme duraklatıldı. Klasörü kontrol edip Kaydet’e tıklayın.",
+  "Klasör seç",
+  "JSON içe aktar",
+  "Klasör seçilmedi",
+  "Geri yükle"
+ ],
+ "ko": [
+  "설정",
+  "백업 폴더",
+  "마지막 백업",
+  "정보 없음",
+  "자동 백업",
+  "간격",
+  "분",
+  "LinkVault가 열려 있을 때만 작동합니다. 빈 라이브러리는 백업을 자동으로 덮어쓰지 않습니다.",
+  "라이브러리 이동",
+  "링크 · 설명 → JSON",
+  "JSON 내보내기",
+  "설정은 즉시 저장됩니다",
+  "완료",
+  "백업이 일시 중지되었습니다. 폴더를 확인하고 저장을 누르세요.",
+  "폴더 선택",
+  "JSON 가져오기",
+  "선택한 폴더 없음",
+  "복원"
+ ],
+ "it": [
+  "Impostazioni",
+  "Cartella di backup",
+  "Ultimo backup",
+  "Nessun dato",
+  "Backup automatico",
+  "Intervallo",
+  "min",
+  "Funziona solo con LinkVault aperto. Una raccolta vuota non sovrascrive automaticamente il backup.",
+  "Trasferisci raccolta",
+  "Link · Descrizione → JSON",
+  "Esporta JSON",
+  "Impostazioni salvate subito",
+  "Fine",
+  "Backup sospeso. Controlla la cartella e premi Salva.",
+  "Scegli cartella",
+  "Importa JSON",
+  "Nessuna cartella selezionata",
+  "Ripristina"
+ ],
+ "vi": [
+  "Cài đặt",
+  "Thư mục sao lưu",
+  "Bản sao gần nhất",
+  "Chưa có dữ liệu",
+  "Tự động sao lưu",
+  "Khoảng cách",
+  "phút",
+  "Chỉ chạy khi mở LinkVault. Thư viện trống không tự động ghi đè bản sao lưu.",
+  "Chuyển thư viện",
+  "Liên kết · Mô tả → JSON",
+  "Xuất JSON",
+  "Cài đặt được lưu ngay",
+  "Xong",
+  "Đã tạm dừng sao lưu. Kiểm tra thư mục rồi nhấn Lưu.",
+  "Chọn thư mục",
+  "Nhập JSON",
+  "Chưa chọn thư mục",
+  "Khôi phục"
+ ],
+ "fa": [
+  "تنظیمات",
+  "پوشهٔ پشتیبان",
+  "آخرین پشتیبان",
+  "بدون اطلاعات",
+  "پشتیبان‌گیری خودکار",
+  "فاصله",
+  "دقیقه",
+  "فقط وقتی LinkVault باز است کار می‌کند. کتابخانهٔ خالی خودکار جایگزین نسخهٔ پشتیبان نمی‌شود.",
+  "انتقال کتابخانه",
+  "لینک · توضیح → JSON",
+  "خروجی JSON",
+  "تنظیمات بلافاصله ذخیره می‌شوند",
+  "انجام شد",
+  "پشتیبان‌گیری متوقف شد. پوشه را بررسی کنید و ذخیره را بزنید.",
+  "انتخاب پوشه",
+  "ورود JSON",
+  "پوشه‌ای انتخاب نشده است",
+  "بازیابی"
+ ],
+ "pl": [
+  "Ustawienia",
+  "Folder kopii zapasowych",
+  "Ostatnia kopia",
+  "Brak danych",
+  "Automatyczne kopie zapasowe",
+  "Odstęp",
+  "min",
+  "Działa tylko przy otwartym LinkVault. Pusta biblioteka nie zastąpi automatycznie kopii.",
+  "Przenoszenie biblioteki",
+  "Link · Opis → JSON",
+  "Eksportuj JSON",
+  "Ustawienia zapisują się od razu",
+  "Gotowe",
+  "Wstrzymano kopie. Sprawdź folder i kliknij Zapisz.",
+  "Wybierz folder",
+  "Importuj JSON",
+  "Nie wybrano folderu",
+  "Przywróć"
+ ],
+ "uk": [
+  "Налаштування",
+  "Папка резервних копій",
+  "Остання копія",
+  "Немає даних",
+  "Автоматичне резервне копіювання",
+  "Інтервал",
+  "хв",
+  "Працює, поки відкрито LinkVault. Порожня бібліотека не замінює копію автоматично.",
+  "Перенесення бібліотеки",
+  "Посилання · Опис → JSON",
+  "Експорт JSON",
+  "Налаштування зберігаються одразу",
+  "Готово",
+  "Копіювання призупинено. Перевірте папку й натисніть «Зберегти».",
+  "Вибрати папку",
+  "Імпорт JSON",
+  "Папку не вибрано",
+  "Відновити"
+ ],
+ "nl": [
+  "Instellingen",
+  "Back-upmap",
+  "Laatste back-up",
+  "Geen gegevens",
+  "Automatische back-up",
+  "Interval",
+  "min",
+  "Werkt zolang LinkVault open is. Een lege bibliotheek overschrijft de back-up nooit automatisch.",
+  "Bibliotheek overzetten",
+  "Link · Beschrijving → JSON",
+  "JSON exporteren",
+  "Instellingen worden meteen opgeslagen",
+  "Klaar",
+  "Back-up gepauzeerd. Controleer de map en klik op Opslaan.",
+  "Map kiezen",
+  "JSON importeren",
+  "Geen map gekozen",
+  "Herstellen"
+ ]
+};
+const labels='title folder last never auto every min hint transfer details export saved done paused choose import none restore'.split(' ');
+const ui=k=>wording[currentLang][labels.indexOf(k)];
+const option=k=>localStorage.getItem('LinkVault.03.'+k);
+const put=(k,v)=>localStorage.setItem('LinkVault.03.'+k,v);
+let timer,paused=false;
+function displayStorage(){
+ document.querySelectorAll('[data-ui]').forEach(n=>n.textContent=ui(n.dataset.ui));
+ el('locationLabel').textContent=rootFolder?rootFolder.name+(rootFolder.name===directoryName?'':' / '+directoryName):ui('none');
+ el('resetPath').style.display=rootFolder===portable?'none':'inline-flex';el('choose').style.display=window.showDirectoryPicker?'inline-flex':'none';el('choose').textContent=ui('choose');el('legacy').textContent=ui('import');
+ document.querySelector('[data-i18n=load]').textContent=ui('restore');
+ el('interval').replaceChildren(...[5,15,30,60].map(n=>new Option(n.toLocaleString(currentLang)+' '+ui('min'),n)));
+ el('interval').value=option('interval')||'15';
+ el('auto').checked=option('auto')==='1';el('interval').disabled=!el('auto').checked;
+ el('backupNotice').hidden=!paused;el('backupNotice').textContent=ui('paused');
+ const stamp=Number(option('last'));
+ el('lastDate').textContent=rootFolder&&stamp?new Date(stamp).toLocaleString(currentLang):ui('never');
+}
+async function inspectFolder(){
+ const h=rootFolder;if(!h)return;
+ try{
+  if(await h.queryPermission({mode:'read'})!=='granted')return;
+  const dir=await optional(()=>dataFolder(h,false));
+  const file=dir===portable?await optional(async()=>({lastModified:(await native('stat','links.compact.json')).time})):dir&&await optional(()=>readFile(dir,'links.compact.json'));
+  if(h===rootFolder&&!busy){put('last',file?.lastModified||0);displayStorage()}
+ }catch{}
+}
+el('openPrefs').onclick=()=>{displayStorage();el('prefs').showModal();inspectFolder()};
+el('interval').onchange=e=>{put('interval',e.target.value);schedule()};
+el('auto').onchange=async e=>{
+ const on=e.target.checked;
+ if(on&&!rootFolder)await runStorage(chooseFolder);
+ put('auto',on&&rootFolder?'1':'0');paused=false;displayStorage();schedule();
+};
+function schedule(){
+ clearInterval(timer);
+ if(option('auto')==='1')timer=setInterval(autoBackup,Number(option('interval')||15)*60000);
+}
+async function autoBackup(){
+ if(!ready||busy||paused||option('auto')!=='1')return;
+ busy=true;
+ try{
+  if(!rootFolder||await rootFolder.queryPermission({mode:'readwrite'})!=='granted')throw Error();
+  await backup(rootFolder,true);
+ }catch{paused=true;displayStorage()}finally{busy=false}
+}
+function exportAll(){return runStorage(async()=>{
+ const blob=new Blob([JSON.stringify(await loadPages())],{type:'application/json'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);
+ a.download='LinkVault_export_'+new Date().toISOString().replace(/[:.]/g,'-')+'.json';
+ el('prefs').append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000);
+})}
+async function runStorage(task){
+ if(busy||!ready)return;
+ busy=true;document.body.inert=true;el('prefs').inert=true;
+ try{await task()}
+ catch(e){if(e.name!=='AbortError')alert(problem(e))}
+ finally{document.body.inert=false;el('prefs').inert=false;inspectFolder();busy=false}
+}
+async function chooseFolder(){
+ if(!window.showDirectoryPicker)throw Error(t('browser'));
+ const h=await window.showDirectoryPicker({id:'LinkVault',mode:'readwrite'});
+ rootFolder=h;put('last',0);paused=false;displayStorage();
+ try{await settings(h)}catch{alert(t('session'))}
+ return h;
+}
+async function accessFolder(mode){
+ if(!rootFolder)return portable;
+ if(await rootFolder.queryPermission({mode})!=='granted'&&await rootFolder.requestPermission({mode})!=='granted')
+  throw Error(t('permission'));
+ return rootFolder;
+}
+async function optional(fn){try{return await fn()}catch(e){if(e.name!=='NotFoundError')throw e;return null}}
+const host=window.chrome.webview;
+const waiting=new Map();let serial=0;
+host.addEventListener('message',e=>{
+ const [id,status,time,body]=e.data.split('|');
+ const cb=waiting.get(id);if(!cb)return;
+ waiting.delete(id);clearTimeout(cb.timer);
+ if(status==='ok')cb.ok({time:Number(time),body});
+ else cb.no(new DOMException('LinkVault',status==='missing'?'NotFoundError':'OperationError'));
+});
+function native(op,name,payload=''){
+ return new Promise((ok,no)=>{
+  const id=String(++serial);
+  const timer=setTimeout(()=>{waiting.delete(id);no(Error())},90000);
+  waiting.set(id,{ok,no,timer});
+  host.postMessage([id,op,name,payload].join('|'));
+ });
+}
+const portable={name:'LinkVault_Data',queryPermission:async()=>'granted',getDirectoryHandle:async()=>portable};
+async function readFile(dir,name){
+ if(dir!==portable)return (await dir.getFileHandle(name)).getFile();
+ const {time,body}=await native('read',name);
+ const raw=atob(body),bytes=new Uint8Array(raw.length);
+ for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);
+ return new File([bytes],name,{lastModified:time,type:name.endsWith('.json')?'application/json':'application/octet-stream'});
+}
+async function writeFile(dir,name,content){
+ if(dir===portable){
+  const uri=await dataURL(content instanceof Blob?content:new Blob([content]));
+  await native('write',name,uri.slice(uri.indexOf(',')+1));return;
+ }
+ const h=await dir.getFileHandle(name,{create:true});
+ const w=await h.createWritable();
+ try{await w.write(content);await w.close()}catch(e){await w.abort().catch(()=>{});throw e}
+}
+function dataURL(blob){
+ return new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=()=>reject(reader.error);reader.readAsDataURL(blob)});
+}
+async function dataFolder(root,create){
+ return root.name===directoryName?root:root.getDirectoryHandle(directoryName,{create});
+}
+function saveToFile(){return runStorage(async()=>{
+ await backup(await accessFolder('readwrite'),false);
+})}
+async function backup(root,automatic){
+ const snapshot=await loadPages();
+ if(automatic&&!snapshot.some(p=>p.rows.some(filled)))return;
+ let previousPages;
+ const dir=await dataFolder(root,true);
+ const previous=await optional(()=>readFile(dir,'links.compact.json'));
+ if(previous?.size){
+  const old=JSON.parse(await previous.text());
+  if(old.format!=='LinkVault/1'||!Array.isArray(old.pages))throw Error(t('invalidFileFormat'));
+  previousPages=old.pages;
+  if(!automatic&&!snapshot.some(p=>p.rows.some(r=>r.link||r.desc))&&!confirm(t('empty')))return;
+ }
+ if(automatic&&JSON.stringify(snapshot)===JSON.stringify(previousPages))return;
+ if(previous?.size)await writeFile(dir,'links.compact.previous.json',previous);
+ await writeFile(dir,'links.compact.json',JSON.stringify({format:'LinkVault/1',saved:new Date().toISOString(),pages:snapshot},null,2));
+ put('last',Date.now());paused=false;displayStorage();
+ if(!automatic)showNotification(t('dataSaved'));
+}
+function loadFromFile(){return runStorage(async()=>{
+ const root=await accessFolder('read');
+ const dir=await optional(()=>dataFolder(root,false));
+ const current=dir&&(await optional(()=>readFile(dir,'links.compact.json'))||await optional(()=>readFile(dir,'links.json')));
+ if(current?.size)return restore(await current.text(),dir);
+ const old=await optional(()=>readFile(root,legacyName));
+ if(!old)throw Error(t('missing'));
+ await restore(await old.text());
+})}
+function importJSON(){
+ const input=document.createElement('input');input.type='file';input.accept='.json,application/json';
+ input.onchange=()=>runStorage(async()=>{
+  const text=await input.files[0].text();
+  if(Array.isArray(JSON.parse(text)))return restore(text);
+  const root=await accessFolder('read');await restore(text,await dataFolder(root,false));
+ });
+ input.click();
+}
+async function restore(text,dir){
+ const obj=JSON.parse(text),external=!Array.isArray(obj);
+ const list=external&&obj?.format==='LinkVault/1'?obj.pages:obj;
+ const bad=()=>{throw Error(t('invalidFileFormat'))};
+ if(!Array.isArray(list)||!list.length)bad();
+ const ids=new Set(),result=[];
+ for(const p of list){
+  if(!Array.isArray(p?.rows))bad();
+  for(const r of p.rows){
+   if(!r||typeof r!=='object'||Array.isArray(r)||!['link','desc','image'].some(k=>k in r))bad();
+   for(const k of ['link','desc','image'])if(r[k]!=null&&typeof r[k]!=='string')bad();
+  }
+  const normalized=normalizePage(p,result.length);
+  if(ids.has(normalized.id))bad();ids.add(normalized.id);
+  if(normalized.nameKey!=='defaultPageName')delete normalized.nameKey;
+  result.push(normalized);
+ }
+ if(!result.some(p=>p.rows.some(filled))&&list.some(p=>p.rows.some(r=>r.image)))bad();
+ const count=pages.reduce((n,p)=>n+p.count,0);
+ if((count||pages.length>1||!pages[0].nameKey)&&!confirm(t('entries')+' · '+count.toLocaleString(currentLang)+'\n'+t('disk')+'\n'+t('importConfirm')))return;
+ await replaceLibrary(result);
+ el('prefs').close();rendered=null;pages=await catalog();activePageId=pages[0].id;localStorage.removeItem(offsetKey(activePageId));renderTabs();renderTable();showNotification(t('dataLoaded'));
+}
+function showNotification(msg, isError = false) {
+            const notif = document.getElementById('notification');
+            notif.textContent = msg;
+            notif.style.background = isError ? 'var(--danger)' : 'var(--success)';
+            notif.classList.add('show');
+            setTimeout(() => notif.classList.remove('show'), 3000);
+        }
+        function renderTabs() {
+            const c = document.getElementById('tabsContainer');
+            const btn = c.querySelector('.add-tab');
+            c.innerHTML = '';
+            pages.forEach(p => {
+                const tab = document.createElement('div');
+                tab.className = 'tab ' + (p.id === activePageId ? 'active' : '');
+                tab.dataset.pageId = p.id;
+                // Имя вкладки редактируется только по двойному клику, чтобы обычный
+                // клик по категории переключал страницу, а не ставил курсор в текст.
+                const nameSpan = document.createElement('span');
+                nameSpan.className = 'tab-name';
+                nameSpan.textContent = p.nameKey ? t(p.nameKey) : p.name;
+                nameSpan.title = t('renameHint');
+                nameSpan.addEventListener('dblclick', e => {
+                    e.stopPropagation();
+                    nameSpan.contentEditable = 'plaintext-only';
+                    nameSpan.focus();
+                    const range = document.createRange();
+                    range.selectNodeContents(nameSpan);
+                    const selection = window.getSelection();
+                    selection.removeAllRanges();
+                    selection.addRange(range);
+                });
+                nameSpan.onblur = () => {
+                    const cancelled = nameSpan.dataset.renameCancelled === '1';
+                    delete nameSpan.dataset.renameCancelled;
+                    nameSpan.contentEditable = 'false';
+                    if (cancelled) {
+                        nameSpan.textContent = p.nameKey ? t(p.nameKey) : p.name;
+                        return;
+                    }
+                    renamePage(p.id, nameSpan.innerText);
+                };
+                nameSpan.onkeydown = e => {
+                    if (e.key === 'Enter') { e.preventDefault(); nameSpan.blur(); }
+                    if (e.key === 'Escape') {
+                        e.preventDefault();
+                        nameSpan.dataset.renameCancelled = '1';
+                        nameSpan.blur();
+                    }
+                };
+                const close = document.createElement('span');
+                close.className = 'tab-close';
+                close.title=t('deletePageConfirm');close.textContent = '×';
+                close.onclick = e => { e.stopPropagation(); deletePage(p.id); };
+                tab.appendChild(nameSpan);
+                tab.appendChild(close);
+                // Переключаем только классы: перерисовка вкладок ломала бы
+                // двойной клик по названию и мигала бы при каждом переключении.
+                tab.onclick = e => {
+                    if (e.target.classList.contains('tab-close')) return;
+                    if (nameSpan.isContentEditable) return;
+                    if (activePageId === p.id) return;
+                    activePageId = p.id;
+                    highlightActiveTab();
+                    renderTable();
+                };
+                c.appendChild(tab);
+            });
+            if (btn) c.appendChild(btn);
+        }
+        function highlightActiveTab() {
+            document.querySelectorAll('#tabsContainer .tab').forEach(tab => {
+                tab.classList.toggle('active', tab.dataset.pageId === activePageId);
+            });
+        }
+        let current=null,ticket=0,frame=0;
+const pinned=new Set();
+function release(p){
+ if(p.rows&&!p.rows.some(r=>pinned.has(r))){delete p.rows;delete p.keys;delete p.loaded;}
+}
+const rowHeight=36;
+function locate(p,y){return Math.min(p.keys.length-1,Math.max(0,Math.floor(y/rowHeight)))}
+function gap(size){
+ const tr=document.createElement('tr');tr.className='gap';tr.setAttribute('aria-hidden','true');
+ const td=tr.insertCell();td.colSpan=4;td.style.height=size+'px';return tr;
+}
+function arrange(p,indices){
+ const body=el('tableBody');
+ for(const tr of Array.from(body.children)){
+  if(!tr.dataset.idx||!indices.has(+tr.dataset.idx))tr.remove();
+ }
+ let next=body.firstChild,prev=0;
+ function add(tr){
+  if(tr!==next)body.insertBefore(tr,next);
+  else next=next.nextSibling;
+ }
+ for(const i of [...indices].sort((a,b)=>a-b)){
+  if(i>prev)add(gap((i-prev)*rowHeight));
+  const tr=next&&+next.dataset.idx===i?next:buildRow(p,p.rows[i],i);
+  tr.style.height=36+'px';
+  tr.setAttribute('aria-rowindex',i+2);
+  add(tr);prev=i+1;
+ }
+ if(prev<p.keys.length)add(gap((p.keys.length-prev)*rowHeight));
+ for(const i of p.loaded)if(!indices.has(i)&&!pinned.has(p.rows[i])){delete p.rows[i];p.loaded.delete(i)}
+ el('mainTable').setAttribute('aria-rowcount',p.keys.length+1);
+}
+function queueWindow(){
+ if(!frame)frame=requestAnimationFrame(()=>{frame=0;refreshWindow()});
+}
+function refreshWindow(){return draw().catch(fail)}
+async function draw(){
+ const p=current;if(!p||p.id!==activePageId)return;
+ const token=++ticket;
+ const first=Math.max(0,locate(p,pane.scrollTop)-5);
+ const end=Math.min(p.keys.length,locate(p,pane.scrollTop+pane.clientHeight)+6);
+ const wanted=new Set();
+ for(let i=first;i<end;i++)wanted.add(i);
+ const focus=document.activeElement?.closest('#tableBody tr[data-idx]');
+ if(focus)wanted.add(+focus.dataset.idx);
+ if(drag?.page===p){const i=p.rows.indexOf(drag.row);if(i>=0)wanted.add(i)}
+ const missing=[...wanted].filter(i=>!p.rows[i]);
+ if(missing.length){
+  const store=db.transaction('items').objectStore('items');
+  const results=await Promise.all(missing.map(i=>request(store.get([p.id,Math.abs(p.keys[i])]))));
+  if(token!==ticket||p!==current)return;
+  missing.forEach((i,j)=>{
+   const r=results[j];
+   if(!r&&i!==p.keys.length-1)throw Error();
+   p.rows[i]=r?{link:r.link,desc:r.desc,_full:filled(r)}:blank();
+  });
+ }
+ for(const i of wanted)p.loaded.add(i);
+ arrange(p,wanted);refreshDuplicates(p);
+}
+async function renderTable(){
+ hideTip();const y=saveView(),generation=++viewGeneration;
+ ++ticket;handleDragEnd();contextRowIdx=null;el('contextMenu').style.display='none';
+ const p=pages.find(x=>x.id===activePageId);
+ if(current&&current!==p){
+  const old=current;
+  for(const i of old.loaded)if(!pinned.has(old.rows[i]))delete old.rows[i];
+  old.loaded.clear();
+  release(old)
+ }
+ current=null;
+ el('tableBody').replaceChildren();
+ if(!p)return;
+ try{
+  if(!p.keys){
+   const state=await request(db.transaction('positions').objectStore('positions').get(p.id));
+   if(generation!==viewGeneration)return;
+   Object.assign(p,state);p.rows=new Array(p.keys.length);
+  }
+  p.loaded=new Set(Object.keys(p.rows).map(Number));current=p;
+  el('tableBody').append(gap(p.keys.length*rowHeight));pane.scrollTop=y;
+  await refreshWindow();
+ }catch(e){fail(e)}
+}
+function filled(r){return !!(r.link||r.desc)}
+function refreshDuplicates(page){
+ if(current!==page)return;
+ const index=db.transaction('items').objectStore('items').index('address');
+ for(const tr of el('tableBody').querySelectorAll('tr[data-idx]')){
+  const row=page.rows[+tr.dataset.idx],link=row?.link;
+  if(!link){tr.classList.remove('duplicate');continue}
+  index.count([page.id,link]).onsuccess=e=>{if(row.link===link)tr.classList.toggle('duplicate',e.target.result>1)};
+ }
+}
+function buildRow(page,row,idx){
+                const tr = document.createElement('tr');
+                tr.className = 'draggable';
+                tr.dataset.idx=idx;
+                const tdNum = document.createElement('td');
+                tdNum.className='col-num';tdNum.title=t('move');tdNum.onpointerdown=e=>beginMove(e,page,row,tr);tdNum.style.cursor='grab';
+                tdNum.innerText = (idx + 1).toLocaleString(currentLang);
+                tdNum.oncontextmenu = e => {
+                    e.preventDefault(); contextRowIdx = idx;
+                    tr.classList.add('context-active');
+                    const m = document.getElementById('contextMenu');
+                    m.style.display = 'block'; m.style.left = e.pageX + 'px'; m.style.top = e.pageY + 'px';
+                };
+                tr.appendChild(tdNum);
+                const tdLink = document.createElement('td');
+                tdLink.className = 'col-link link-cell';
+                tdLink.contentEditable = true;
+                tdLink.dataset.field = 'link';
+                tdLink.dataset.idx = idx;
+                if (row.link) {
+                    const short = row.link.length > 45 ? row.link.slice(0,45)+'...' : row.link;
+                    const a=document.createElement('a');
+                    const dest=validLink(row.link);if(dest)a.href=dest;
+                    a.draggable=false;a.target='_blank';a.rel='noopener noreferrer';a.className='truncate';a.textContent=short;
+                    const tip=document.createElement('span');tip.className='tooltip-text';tip.textContent=row.link;a.append(tip);
+ const box=document.createElement('div');box.className='urlBox';
+ const edit=document.createElement('button');edit.className='editURL';
+ edit.title=t('editURL');edit.setAttribute('aria-label',edit.title);
+ edit.innerHTML='<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 21l5-1 13-13-4-4L4 16zM14 6l4 4"/></svg>';
+ box.append(a,edit);tdLink.append(box);
+ edit.onclick=()=>{tdLink.textContent=row.link;tdLink.contentEditable='plaintext-only';tdLink.focus()};
+ if(!dest)a.onclick=edit.onclick;
+                } else {
+                    tdLink.innerHTML = `<span class="placeholder">${t('linkPlaceholder')}</span>`;
+                }
+                setupCell(tdLink, row, idx,page);
+                tr.appendChild(tdLink);
+                const tdImg = document.createElement('td');
+                tdImg.className = 'col-img';
+                if(mode==='live'){
+ const button=document.createElement('button');button.className='eye';button.innerHTML=eyeIcon;
+ button.title=t('live');button.setAttribute('aria-label',t('live'));button.hidden=!validLink(row.link);
+ button.onclick=()=>previewLink(row);tdImg.append(button);
+                }tr.appendChild(tdImg);
+                const tdDesc = document.createElement('td');
+                tdDesc.className = 'col-desc';
+                tdDesc.tabIndex=0;
+                tdDesc.dir='auto';tdDesc.dataset.field = 'desc';
+                tdDesc.dataset.idx = idx;
+                if (row.desc) {
+                    const short=row.desc.replace(/\s+/g,' ');
+                    const span=document.createElement('span');span.className='truncate';span.textContent=short;
+                    tdDesc.append(span);
+                } else {
+                    tdDesc.innerHTML = `<span class="placeholder">${t('descPlaceholder')}</span>`;
+                }
+                tdDesc.onmouseenter=()=>{if(!tdDesc.firstElementChild?.matches('textarea'))fullTip(tdDesc,row.desc)};
+                tdDesc.onmouseleave=leaveTip;
+                tdDesc.onfocus=()=>{
+                 hideTip();
+                 const edit=document.createElement('textarea');
+                 edit.wrap='off';edit.rows=1;edit.dir='auto';edit.value=row.desc;
+                 edit.setAttribute('aria-label',t('columnDescription'));
+                 edit.oninput=()=>{
+                  if(page.rows?.[idx]!==row)return;
+                  row.desc=edit.value;commit(page,row);
+                 };
+                 edit.onblur=()=>{
+                  if(tdDesc.isConnected&&page.rows?.[idx]===row)tdDesc.replaceWith(buildRow(page,row,idx).cells[3]);
+                  queueWindow();
+                 };
+                 edit.onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();edit.blur()}};
+                 tdDesc.replaceChildren(edit);edit.focus({preventScroll:true});
+                 edit.setSelectionRange(edit.value.length,edit.value.length);
+                };
+                tr.appendChild(tdDesc);
+                return tr;
+}
+const pane=document.querySelector('.table-container');
+const viewKey='LinkVault.displayMode';
+let mode=localStorage.getItem(viewKey)==='text'?'text':'live';
+const eyeIcon='<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12 Q12 -3 22 12 Q12 27 2 12Z"/><circle cx="12" cy="12" r="3.2"/></svg>';
+function updateView(){
+ document.body.dataset.mode=mode;
+ for(const b of el('views').children)b.setAttribute('aria-pressed',String(b.dataset.mode===mode));
+ const th=document.querySelector('th.col-img');
+ th.innerHTML=eyeIcon;th.title=t('live');th.setAttribute('aria-label',th.title);
+ el('dismiss').title=t('close');el('dismiss').setAttribute('aria-label',t('close'));
+}
+el('views').onclick=e=>{
+ const m=e.target.closest('button')?.dataset.mode;
+ if(!m||m===mode)return;
+ const i=current?locate(current,pane.scrollTop):0;
+ remember();mode=m;localStorage.setItem(viewKey,mode);updateView();
+ if(current){localStorage.setItem(offsetKey(current.id),String(i*rowHeight));rendered=null;renderTable()}
+};
+function validLink(s){
+ try{const u=new URL(s);return ['http:','https:'].includes(u.protocol)&&!u.username&&!u.password?u.href:null}catch{return null}
+}
+function previewLink(row){
+ const url=validLink(row.link);if(!url)return;
+ hideTip();host.postMessage('0|preview|'+t('outside')+'|'+url);
+}
+el('preview').onclose=()=>{el('site').replaceChildren();el('external').removeAttribute('href')};
+el('dismiss').onclick=()=>el('preview').close();
+function syncEye(cell,row){
+ const b=cell.parentElement?.querySelector('.eye');if(b)b.hidden=!validLink(row.link);
+}
+let tipTimer;
+function hideTip(){clearTimeout(tipTimer);el('fullTip').hidden=true}
+function leaveTip(){tipTimer=setTimeout(hideTip,220)}
+function fullTip(cell,text){
+ hideTip();if(!text||cell===document.activeElement)return;
+ const tip=el('fullTip');tip.textContent=text;tip.hidden=false;tip.scrollTop=0;
+ const r=cell.getBoundingClientRect();
+ tip.style.left=Math.max(6,Math.min(r.left,innerWidth-tip.offsetWidth-12))+'px';
+ tip.style.top=(r.bottom+tip.offsetHeight+12<innerHeight?r.bottom+3:Math.max(4,r.top-tip.offsetHeight-3))+'px';
+}
+el('fullTip').onmouseenter=()=>clearTimeout(tipTimer);el('fullTip').onmouseleave=hideTip;
+pane.addEventListener('scroll',hideTip);document.addEventListener('pointerdown',e=>{if(e.target!==el('fullTip'))hideTip()});
+const lastKey='LinkVault.lastPage';
+const offsetKey=id=>'LinkVault.compact.'+id;
+let rendered=null,viewGeneration=0;
+function remember(){
+ if(rendered&&current)localStorage.setItem(offsetKey(rendered),String(pane.scrollTop));
+}
+pane.addEventListener('scroll',remember,{passive:true});
+window.addEventListener('pagehide',remember);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)remember()});
+function saveView(){
+ remember();
+ rendered=activePageId;
+ localStorage.setItem(lastKey,activePageId);
+ const selected=document.querySelector('.tab.active');
+ selected?.scrollIntoView({block:'nearest',inline:'nearest'});
+ return Number(localStorage.getItem(offsetKey(rendered)))||0;
+}
+pane.addEventListener('scroll',queueWindow,{passive:true});
+new ResizeObserver(queueWindow).observe(pane);
+function setupCell(cell,row,idx,page){
+ const field=cell.dataset.field;
+ cell.contentEditable=field==='link'&&row.link?'false':'plaintext-only';
+ if(field==='link')cell.onkeydown=e=>{
+  if(cell.isContentEditable&&e.key==='Enter'){e.preventDefault();cell.blur()}
+ };
+ cell.onfocus=()=>{
+  if(!cell.isContentEditable)return;
+  cell.textContent=row[field]||'';
+  const selection=window.getSelection();selection.selectAllChildren(cell);selection.collapseToEnd();
+ };
+ cell.oninput=()=>{
+  if(!pages.includes(page)||!page.rows?.includes(row))return;
+  const raw=cell.innerText;
+  const url=raw.trim().split(/\s+/)[0];
+  row[field]=field==='link'&&url&&!/^https?:\/\//i.test(url)?'https://'+url:raw;
+  commit(page,row);syncEye(cell,row);
+ };
+ cell.onblur=()=>{
+  if(!cell.isContentEditable)return;
+  if(!pages.includes(page)||page.rows?.[idx]!==row||!cell.isConnected)return;queueWindow();
+  let value=cell.innerText.trim();
+  if(field==='link'&&value){
+   value=value.split(/\s+/)[0];
+   if(!/^https?:\/\//i.test(value))value='https://'+value;
+  }
+  if(row[field]!==value){row[field]=value;commit(page,row)}
+  if(cell.isConnected){
+   const fresh=buildRow(page,row,idx).cells[field==='link'?1:3];
+   syncEye(cell,row);cell.replaceWith(fresh);
+   if(field==='link')refreshDuplicates(page);
+  }
+ };
+ if(field==='desc'){cell.onmouseenter=()=>fullTip(cell,row.desc);cell.onmouseleave=leaveTip;return}
+ cell.onmouseenter=()=>positionTooltip(cell.querySelector('.tooltip-text'));
+ cell.onmouseleave=()=>{const tip=cell.querySelector('.tooltip-text');if(tip){tip.style.visibility='hidden';tip.style.opacity='0'}};
+}
+let drag=null;
+function handleDragEnd(){
+ if(!drag)return;
+ clearInterval(drag.timer);
+ drag.tr.classList.remove('dragging');drag.target?.classList.remove('drag-over');
+ drag=null;
+}
+function beginMove(e,page,row,tr){
+ if(e.button!==0||!e.isPrimary||!filled(row)||drag)return;
+ e.preventDefault();document.activeElement?.blur();
+ const id=e.pointerId,handle=e.currentTarget;
+ handle.setPointerCapture(id);
+ const d=drag={page,row,tr,x:e.clientX,y:e.clientY};
+ function track(){
+  if(d!==drag||!d.moving)return;
+  const target=document.elementFromPoint(d.x,d.y)?.closest('#tableBody tr[data-idx]');
+  if(d.target!==target){d.target?.classList.remove('drag-over');d.target=target;target?.classList.add('drag-over')}
+ }
+ handle.onpointermove=m=>{
+  if(d!==drag||m.pointerId!==id)return;
+  if(!d.moving&&Math.hypot(m.clientX-e.clientX,m.clientY-e.clientY)<4)return;
+  d.x=m.clientX;d.y=m.clientY;d.moving=true;tr.classList.add('dragging');track();
+ };
+ d.timer=setInterval(()=>{
+  if(!d.moving)return;
+  const rect=pane.getBoundingClientRect();
+  if(d.y>rect.bottom-22)pane.scrollTop+=14;
+  else if(d.y<rect.top+55)pane.scrollTop-=14;
+  track();
+ },32);
+ handle.onlostpointercapture=handle.onpointercancel=()=>{if(d===drag)handleDragEnd()};
+ handle.onpointerup=m=>{
+  if(d!==drag||m.pointerId!==id)return;
+  d.x=m.clientX;d.y=m.clientY;track();
+  if(d.target)handleDrop.call(d.target);else handleDragEnd();
+ };
+}
+function handleDrop(){
+ const {page,row}=drag;handleDragEnd();
+ if(!pages.includes(page)||page.id!==activePageId)return;
+ const from=page.rows.indexOf(row),to=Math.min(Number(this.dataset.idx),page.rows.length-2);
+ if(from<0||from===to||to<0)return;
+ page.rows.splice(from,1);page.rows.splice(to,0,row);
+ page.keys.splice(to,0,page.keys.splice(from,1)[0]);
+ write((c,o)=>position(page,o)).catch(fail);renderTable();
+}
+        async function addNewPage() {
+            const name = prompt(t('newPagePrompt'), t('newPageDefault'));
+            if (!name) return;
+            const np = { id: 'p_' + Date.now(), name, custom:true, rows: [{ link: '', desc: '' }] };
+            pages.push(np); await savePage(np);
+            activePageId = np.id; renderTabs(); renderTable();
+        }
+        async function renamePage(id, name) {
+            const p = pages.find(x => x.id === id);
+            if (p && name.trim()) {
+                p.name = name.trim();
+                p.custom=true;delete p.nameKey;
+                await savePage(p);
+                renderTabs();
+            }
+        }
+        async function deletePage(id) {
+            if (pages.length <= 1) return alert(t('cannotDeleteOnlyPage'));
+            if (!confirm(t('deletePageConfirm'))) return;
+            await write((cat,pos,items)=>{
+ cat.delete(id);pos.delete(id);items.delete(IDBKeyRange.bound([id,0],[id,Infinity]));
+ });
+ pages=pages.filter(x=>x.id!==id);
+ if(activePageId===id)activePageId=pages[0].id;
+ renderTabs();renderTable();
+ }
+ async function deleteContextRow() {
+            if (contextRowIdx === null) return;
+            if (!confirm(t('deleteRowConfirm'))) return;
+            const page = pages.find(p => p.id === activePageId);
+            const i=contextRowIdx;
+ if(i<page.keys.length-1){
+ const key=Math.abs(page.keys.splice(i,1)[0]);
+ const removed=page.rows.splice(i,1)[0];
+ if(removed?removed._full:true)page.count--;
+ const deletion=write((cat,pos,items)=>{items.delete([page.id,key]);position(page,pos);cat.put(header(page))});
+ el('contextMenu').style.display='none';
+ try{await deletion}catch(e){fail(e);return}
+ }
+ contextRowIdx = null;
+            document.getElementById('contextMenu').style.display = 'none';
+            renderTable();
+        }
+        document.addEventListener('click', e => {
+            if (!e.target.closest('#contextMenu')) {
+                document.getElementById('contextMenu').style.display = 'none';
+                document.querySelectorAll('.context-active').forEach(el => el.classList.remove('context-active'));
+                contextRowIdx = null;
+            }
+        });
+        function positionTooltip(tooltip) {
+            if (!tooltip) return;
+            tooltip.style.visibility = 'visible'; tooltip.style.opacity = '1';
+            const rect = tooltip.parentElement.getBoundingClientRect();
+            const tW = tooltip.offsetWidth;
+            const tH = tooltip.offsetHeight;
+            const vW = window.innerWidth;
+            let left = rect.left;
+            let top = rect.top - tH - 8;
+            if (left + tW > vW - 10) left = vW - tW - 10;
+            if (left < 10) left = 10;
+            if (top < 10) top = rect.bottom + 8;
+            
+            tooltip.style.left = left + 'px';
+            tooltip.style.top = top + 'px';
+        }
+    </script>
+</body>
+</html>

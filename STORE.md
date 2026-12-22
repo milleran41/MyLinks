@@ -1,5 +1,7 @@
 # Публикация в Microsoft Store
 
+Эта инструкция относится к прежнему пакету Microsoft Store и его браузерному адресу. Основная портативная версия 0.11.0.0 распространяется через [отдельный релиз](https://github.com/milleran41/MyLinks/releases/tag/portable-0.11.0.0).
+
 Microsoft Store принимает приложение как **MSIX-пакет с упакованным PWA** (hosted app).
 Отдельный `.exe` не нужен: магазин упаковывает сайт, а данные остаются в IndexedDB
 браузера/Edge WebView. Пакет генерируется в PWABuilder по публичному HTTPS-адресу, а

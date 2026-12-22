@@ -1,0 +1,9 @@
+LinkVault Portable 11 x64. C# WinForms, .NET Framework 4.8.
+Use a Visual Studio Developer Command Prompt with .NET Framework targeting pack.
+Download Microsoft.Web.WebView2 1.0.2903.40 from NuGet and unpack.
+Copy lib/net462/Microsoft.Web.WebView2.Core.dll and Microsoft.Web.WebView2.WinForms.dll
+and runtimes/win-x64/native/WebView2Loader.dll into this directory.
+Build here with
+csc /target:winexe /platform:x64 /optimize+ /win32icon:app.ico /resource:app.html,app /r:System.Windows.Forms.dll /r:System.Drawing.dll /r:Microsoft.Web.WebView2.Core.dll /r:Microsoft.Web.WebView2.WinForms.dll /out:LinkVault.exe Main.cs
+The distributed binary was cross-compiled using Mono mcs 6.12.
+app.html is an embedded resource for the native host, not a standalone web page.
