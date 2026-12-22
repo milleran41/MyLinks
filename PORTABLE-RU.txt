@@ -1,7 +1,6 @@
 ﻿LinkVault Portable 11 • Windows x64 • CodeWerk Studio
 Версия 0.11.0.0 для Windows 11 x64. Сборка без цифровой подписи. Нужны .NET Framework 4.8 и Edge WebView2 Runtime.
-Скачать программу: https://github.com/milleran41/MyLinks/releases/download/portable-0.11.0.0/LinkVault-Portable-11-win-x64.zip
-Скачать исходники: https://github.com/milleran41/MyLinks/releases/download/portable-0.11.0.0/LinkVault-Source-11.zip
+Скачать программу: https://github.com/milleran41/LinkVault-Releases/releases/download/portable-0.11.0.0/LinkVault-Portable-11-win-x64.zip
 
 Распакуйте архив целиком в отдельную папку с правом записи. Запускайте LinkVault.exe.
 

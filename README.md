@@ -2,15 +2,15 @@
 
 **CodeWerk Studio · Windows 11 x64 · Version 0.11.0.0**
 
-[![Download Portable 11](https://img.shields.io/badge/Download-Windows%20x64-16804b?style=for-the-badge)](https://github.com/milleran41/MyLinks/releases/download/portable-0.11.0.0/LinkVault-Portable-11-win-x64.zip) [![Source ZIP](https://img.shields.io/badge/Source-ZIP-2563eb?style=for-the-badge)](https://github.com/milleran41/MyLinks/releases/download/portable-0.11.0.0/LinkVault-Source-11.zip)
+[![Download Portable 11](https://img.shields.io/badge/Download-Windows%20x64-16804b?style=for-the-badge)](https://github.com/milleran41/LinkVault-Releases/releases/download/portable-0.11.0.0/LinkVault-Portable-11-win-x64.zip)
 
-[Release and checksums](https://github.com/milleran41/MyLinks/releases/tag/portable-0.11.0.0) · [SHA-256](<https://github.com/milleran41/MyLinks/releases/download/portable-0.11.0.0/SHA256SUMS.txt>) · [Русская инструкция](PORTABLE-RU.txt) · [Microsoft Store](https://apps.microsoft.com/store/detail/9N41RW4QRZTK?cid=DevShareMCLPCS)
+[Release and checksums](https://github.com/milleran41/LinkVault-Releases/releases/tag/portable-0.11.0.0) · [SHA-256](<https://github.com/milleran41/LinkVault-Releases/releases/download/portable-0.11.0.0/SHA256SUMS.txt>) · [Русская инструкция](PORTABLE-RU.txt) · [Microsoft Store](https://apps.microsoft.com/store/detail/9N41RW4QRZTK?cid=DevShareMCLPCS)
 
-LinkVault Portable 11 is a free Windows link organizer. Save links and notes, arrange records by category and preview live websites in a separate window. The portable ZIP contains the ready-to-run application.
+LinkVault Portable 11 is a free Windows link organizer. Save links and notes, arrange records by category and preview live websites in a separate window. The portable ZIP contains the ready-to-run application. Public downloads and user documentation are maintained in [LinkVault-Releases](https://github.com/milleran41/LinkVault-Releases).
 
 ## Run on Windows
 
-1. Download the [portable ZIP](https://github.com/milleran41/MyLinks/releases/download/portable-0.11.0.0/LinkVault-Portable-11-win-x64.zip).
+1. Download the [portable ZIP](https://github.com/milleran41/LinkVault-Releases/releases/download/portable-0.11.0.0/LinkVault-Portable-11-win-x64.zip).
 2. Extract the entire `LinkVault` folder to a writable location.
 3. Run `LinkVault.exe` from that folder. Keep the configuration and WebView2 libraries alongside it.
 
@@ -33,7 +33,7 @@ Requires Windows 11 x64, .NET Framework 4.8 and Microsoft Edge WebView2 Runtime.
 
 ## Source and build
 
-The verified source files are in [Source/](Source/), including [BUILD.txt](Source/BUILD.txt) and [licenses](Source/licenses/). Download the [source archive](https://github.com/milleran41/MyLinks/releases/download/portable-0.11.0.0/LinkVault-Source-11.zip) separately. Build with C# WinForms, .NET Framework 4.8 targeting assemblies and Microsoft.Web.WebView2 **1.0.2903.40**, using the x64 configuration documented in BUILD.txt.
+The verified source files are in [Source/](Source/), including [BUILD.txt](Source/BUILD.txt) and [licenses](Source/licenses/). Build with C# WinForms, .NET Framework 4.8 targeting assemblies and Microsoft.Web.WebView2 **1.0.2903.40**, using the x64 configuration documented in BUILD.txt.
 
 ## Earlier browser edition and Microsoft Store
 

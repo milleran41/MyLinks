@@ -2,7 +2,7 @@
 
 Windows 11 x64 · Version 0.11.0.0 · CodeWerk Studio
 
-[Download portable ZIP](https://github.com/milleran41/MyLinks/releases/download/portable-0.11.0.0/LinkVault-Portable-11-win-x64.zip) · [Download source ZIP](https://github.com/milleran41/MyLinks/releases/download/portable-0.11.0.0/LinkVault-Source-11.zip) · [SHA-256](https://github.com/milleran41/MyLinks/releases/download/portable-0.11.0.0/SHA256SUMS.txt) · [Русская инструкция](PORTABLE-RU.txt) · [Privacy](PORTABLE-PRIVACY.md)
+[Download portable ZIP](https://github.com/milleran41/LinkVault-Releases/releases/download/portable-0.11.0.0/LinkVault-Portable-11-win-x64.zip) · [SHA-256](https://github.com/milleran41/LinkVault-Releases/releases/download/portable-0.11.0.0/SHA256SUMS.txt) · [Русская инструкция](PORTABLE-RU.txt) · [Privacy](PORTABLE-PRIVACY.md)
 
 ## Getting started
 
@@ -18,4 +18,4 @@ Local edits are stored in the `LinkVault_Data/Profile` directory alongside the e
 
 ## Building from source
 
-Extract the source ZIP or use [Source/](Source/). Follow [BUILD.txt](Source/BUILD.txt) using .NET Framework 4.8 targeting assemblies and Microsoft.Web.WebView2 1.0.2903.40 from official NuGet. The source archive includes C# host code, HTML interface, original icon, configuration and licenses.
+Use [Source/](Source/). Follow [BUILD.txt](Source/BUILD.txt) using .NET Framework 4.8 targeting assemblies and Microsoft.Web.WebView2 1.0.2903.40 from official NuGet. The source archive includes C# host code, HTML interface, original icon, configuration and licenses.
