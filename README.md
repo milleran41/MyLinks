@@ -1,21 +1,23 @@
 # LinkVault
 
+[![Get LinkVault for free on Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Get%20LinkVault%20free-0067b8?style=for-the-badge)](https://apps.microsoft.com/store/detail/9N41RW4QRZTK?cid=DevShareMCLPCS)
+
 [![Browser release](https://img.shields.io/github/v/release/milleran41/MyLinks?label=browser&sort=semver)](https://github.com/milleran41/MyLinks/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Open in browser](https://img.shields.io/badge/open%20in%20browser-GitHub%20Pages-2563eb)](https://milleran41.github.io/MyLinks/)
 
-Save a link, add a note and organize your collection by topic. LinkVault is available as a browser app and a Windows source preview.
+Save a link, add a note and organize your collection by topic. LinkVault is available as a browser app and a free Windows desktop app.
 
 | Edition | Start here | What you can do |
 | --- | --- | --- |
 | Browser | [Open LinkVault](https://milleran41.github.io/MyLinks/) · [Download HTML edition](https://github.com/milleran41/MyLinks/releases/latest/download/LinkVault.zip) | Save links, notes and screenshots in your browser. |
-| Windows x64 | [Portable 11 source and build guide](PORTABLE.md) | Preview live sites or use a compact text list. |
+| Windows x64 | [Get LinkVault on Microsoft Store](https://apps.microsoft.com/store/detail/9N41RW4QRZTK?cid=DevShareMCLPCS) · [Portable 11 source and build guide](PORTABLE.md) | Preview live sites or use a compact text list. |
 
 ## LinkVault App · Windows desktop
 
-Version 0.11.0.0 (x64) was submitted for Microsoft Store certification on 17 December 2026. The download above is the browser edition. The Windows app uses WebView2 for optional website previews. Opening a preview contacts the site. Export your library before switching editions or uninstalling. See [privacy details](PRIVACY.md).
+[LinkVault for Windows (x64)](https://apps.microsoft.com/store/detail/9N41RW4QRZTK?cid=DevShareMCLPCS) is now available for free on Microsoft Store. The ZIP download is for the browser edition. The Windows app uses WebView2 for optional website previews. Opening a preview contacts the site. Export your library before switching editions or uninstalling. See [privacy details](PRIVACY.md).
 
-## LinkVault Portable 11 · Windows preview
+## LinkVault Portable 11 · Windows source build
 
 ![LinkVault Portable 11 with two categories and three saved links. The arrow points to Settings.](portable-11.png)
 
@@ -36,7 +38,7 @@ Drag a row by its number to reorder it. Repeated URLs are highlighted within a c
 | **Run in browser** | Open <https://milleran41.github.io/MyLinks/> |
 | **Install as an app** | Open the link above in Edge or Chrome → `⋯` → *Apps* → *Install this site as an app* |
 | **Single file** | Download [LinkVault.zip](https://github.com/milleran41/MyLinks/releases/latest/download/LinkVault.zip), unpack it, double-click `LinkVault.html` |
-| **Microsoft Store** | Desktop submission pending. See the Windows section above. |
+| **Microsoft Store** | [Download the free Windows app](https://apps.microsoft.com/store/detail/9N41RW4QRZTK?cid=DevShareMCLPCS). |
 
 The browser edition is a standalone HTML app, so the file you launch is
 `LinkVault.html`. The installed web app is the same code and stores data in the same
